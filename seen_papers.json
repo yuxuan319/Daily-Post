@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "4ed76ea1382775b0381d308faafa09a0e2e71fd4",
-    "title": "Multi-actuator Haptic Handle Using Soft Material for Vibration Isolation",
-    "url": "https://doi.org/10.1007/978-3-031-70061-3_21",
-    "date": "2026-09-09"
-  },
-  {
-    "paperId": "5b66bfd87f4bd888e1fbe6f47e9e275c6fdf3735",
-    "title": "Programmable Telescopic Soft Pneumatic Actuators for Deployable and Shape Morphing Soft Robots",
-    "url": "https://doi.org/10.1109/RoboSoft67810.2026.11522841",
-    "date": "2026-09-09"
-  },
-  {
-    "paperId": "e668ff89a66fe687c162c4c7db1bd8e177948fc1",
-    "title": "VSTaI: Design and Characterization of Variable-Stiffness Tactile Interfaces Based on 3D-Printed Structured Fabrics",
-    "url": "https://doi.org/10.1007/978-3-032-32350-7_38",
-    "date": "2026-09-09"
-  },
-  {
-    "paperId": "fcc129ba9a8d058b282cb34adfd77afc0d557416",
-    "title": "Advances in shape memory alloy textiles for wearable applications: A critical review",
-    "url": "https://doi.org/10.1177/15280837251324899",
-    "date": "2026-09-09"
-  },
-  {
-    "paperId": "d70d521ce7702aa1ee34f621db4ec1bdd36a4b67",
-    "title": "Vibration\u2013Color\u2013Emotion Correspondences for Affective Haptic Feedback",
-    "url": "https://doi.org/10.1109/HAPTICS66823.2026.11495492",
-    "date": "2026-09-09"
-  },
-  {
     "paperId": "25c7761ae093327b1bc76870b9621d334c38d02d",
     "title": "A Hybrid Haptic Device Integrating Pneumatic and Electromagnetic Actuators for Realistic Tactile Signal Feedback",
     "url": "https://doi.org/10.1002/aisy.202400674",
@@ -2398,5 +2368,35 @@
     "title": "Mxene-based wearable self-powered and photothermal triboelectric nanogenerator patches for wound healing acceleration and tactile sensing",
     "url": "https://doi.org/10.1016/j.cej.2024.148949",
     "date": "2026-11-27"
+  },
+  {
+    "paperId": "ec14e18589a97e98f3d49312172b72f95868435c",
+    "title": "Constructing out-of-plane oriented two-dimensional covalent organic framework films for stretchable electronics",
+    "url": "https://doi.org/10.1038/s41467-025-67231-4",
+    "date": "2026-11-28"
+  },
+  {
+    "paperId": "c427d71471e7e994dd3557b82f15636b55408d61",
+    "title": "Origami-based Haptic Syringe for Local Anesthesia Simulator.",
+    "url": "https://doi.org/10.1109/TOH.2024.3353924",
+    "date": "2026-11-28"
+  },
+  {
+    "paperId": "1779477674d57d9b79c62b0fd45b586994986ddc",
+    "title": "Visual-to-Haptic Augmentation in XR: A Wearable Glove for Perceptual Grounding in Multimodal Interaction",
+    "url": "https://doi.org/10.48550/arXiv.2608.10368",
+    "date": "2026-11-28"
+  },
+  {
+    "paperId": "249812c63a1aeb84362211f07069069228e39239",
+    "title": "Shape memory polymer surfaces with controllable roughness for multiscale switchable dry adhesion",
+    "url": "https://doi.org/10.1038/s41467-025-60220-7",
+    "date": "2026-11-28"
+  },
+  {
+    "paperId": "785bf47bfd4ce3dbd8e5136342da326adf0a0b01",
+    "title": "Stiffness estimation of delicate objects using a soft haptic whisker",
+    "url": "https://doi.org/10.1109/RoboSoft63089.2025.11020865",
+    "date": "2026-11-28"
   }
 ]
