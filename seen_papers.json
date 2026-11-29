@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "25c7761ae093327b1bc76870b9621d334c38d02d",
-    "title": "A Hybrid Haptic Device Integrating Pneumatic and Electromagnetic Actuators for Realistic Tactile Signal Feedback",
-    "url": "https://doi.org/10.1002/aisy.202400674",
-    "date": "2026-09-10"
-  },
-  {
-    "paperId": "ec4b2fef0908ad0a36c1469fde6c9bb22127212f",
-    "title": "Exploring Approaches for Handheld Geometric Shape-Changing Tangible Interfaces",
-    "url": "https://doi.org/10.1145/3689050.3705982",
-    "date": "2026-09-10"
-  },
-  {
-    "paperId": "ab989b80e6644d258cd4397e564b0e2ac5ac060b",
-    "title": "A Woven Soft Wrist-Gripper Composite End-Effector with Variable Stiffness: Design, Modeling, and Characterization",
-    "url": "https://doi.org/10.3390/machines13111042",
-    "date": "2026-09-10"
-  },
-  {
-    "paperId": "7c477f5ee3c6fd870d9b4680f726015fcb250064",
-    "title": "Shape memory polymer and composites for space applications: A review",
-    "url": "https://doi.org/10.1002/pc.29707",
-    "date": "2026-09-10"
-  },
-  {
-    "paperId": "3ccad3010b2d96fa409029608b151e01330b94a3",
-    "title": "A self-damping triboelectric tactile patch for self-powered wearable electronics",
-    "url": "https://doi.org/10.1016/j.esci.2024.100324",
-    "date": "2026-09-10"
-  },
-  {
     "paperId": "293f6fa51fcd28981952c1a5e89644130be3236a",
     "title": "The Snail: A Wearable Actuated Prop to Simulate Grasp of Rigid and Soft Objects in Virtual Reality",
     "url": "https://doi.org/10.1109/TOH.2025.3548478",
@@ -2398,5 +2368,35 @@
     "title": "Stiffness estimation of delicate objects using a soft haptic whisker",
     "url": "https://doi.org/10.1109/RoboSoft63089.2025.11020865",
     "date": "2026-11-28"
+  },
+  {
+    "paperId": "44acec5d35694ead0716fd65288f00f44dc4e0e9",
+    "title": "Bioinspired Poisson\u2011actuated gating enabled high-sensitivity and stretchable multidirectional strain sensing",
+    "url": "https://doi.org/10.1038/s41528-026-00644-3",
+    "date": "2026-11-29"
+  },
+  {
+    "paperId": "65314fe76922a9b25e404af299d2f5d30dfa5b5c",
+    "title": "Development of Second Prototype of Twin-Driven Magnetorheological Fluid Actuator for Haptic Device",
+    "url": "https://doi.org/10.3390/mi15101184",
+    "date": "2026-11-29"
+  },
+  {
+    "paperId": "0c89a6f7061eedda5e906e78c7d71523ced31bb1",
+    "title": "A Feedback-Controlled Jamming Approach for Variable-Stiffness Actuators in Untethered Soft Robots",
+    "url": "https://doi.org/10.1109/RoboSoft63089.2025.11020902",
+    "date": "2026-11-29"
+  },
+  {
+    "paperId": "c2d5e7ba9ebc6fe844ed39d645140737dd13dbf4",
+    "title": "High\u2010Strength, Antiswelling Directional Layered PVA/MXene Hydrogel for Wearable Devices and Underwater Sensing",
+    "url": "https://doi.org/10.1002/advs.202405880",
+    "date": "2026-11-29"
+  },
+  {
+    "paperId": "ee42dd6c1c79034a0b79438ce9550246c488717c",
+    "title": "Enhancing haptic continuity in virtual reality using a continuity reinforcement skeleton",
+    "url": "https://doi.org/10.1038/s41467-025-58318-z",
+    "date": "2026-11-29"
   }
 ]
