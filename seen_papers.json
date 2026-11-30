@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "293f6fa51fcd28981952c1a5e89644130be3236a",
-    "title": "The Snail: A Wearable Actuated Prop to Simulate Grasp of Rigid and Soft Objects in Virtual Reality",
-    "url": "https://doi.org/10.1109/TOH.2025.3548478",
-    "date": "2026-09-11"
-  },
-  {
-    "paperId": "1927c4c8e78ac35e8523be4d835a5c7a7a979325",
-    "title": "Dancing with Inflatables: Design Bistable Inflatable Wearables for Choreographic Tools",
-    "url": "https://doi.org/10.1145/3746058.3758387",
-    "date": "2026-09-11"
-  },
-  {
-    "paperId": "d3c54e0e6dd74e3351a0a447c71e479865f4fd30",
-    "title": "The T-Blep: A Soft Optical Sensor for Stiffness and Contact Force Measurement",
-    "url": "https://doi.org/10.3390/mi15020233",
-    "date": "2026-09-11"
-  },
-  {
-    "paperId": "ad6962df11d2e081ebe3d72da14cf8f5494a74b7",
-    "title": "Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation",
-    "url": "https://doi.org/10.48550/arXiv.2510.13324",
-    "date": "2026-09-11"
-  },
-  {
-    "paperId": "093e9fc0ccca3c08c2109fc0c88f617347223675",
-    "title": "Highly Programmable Haptic Decoding and Self\u2010Adaptive Spatiotemporal Feedback Toward Embodied Intelligence",
-    "url": "https://doi.org/10.1002/adfm.202500633",
-    "date": "2026-09-11"
-  },
-  {
     "paperId": "e38dcbdf77b0db4f250f5515463eba8a9e5344eb",
     "title": "Microfluidic-enabled three-dimensional stretchable thermoelectrics",
     "url": "https://doi.org/10.1038/s41528-025-00429-0",
@@ -2398,5 +2368,35 @@
     "title": "Enhancing haptic continuity in virtual reality using a continuity reinforcement skeleton",
     "url": "https://doi.org/10.1038/s41467-025-58318-z",
     "date": "2026-11-29"
+  },
+  {
+    "paperId": "4ed76ea1382775b0381d308faafa09a0e2e71fd4",
+    "title": "Multi-actuator Haptic Handle Using Soft Material for Vibration Isolation",
+    "url": "https://doi.org/10.1007/978-3-031-70061-3_21",
+    "date": "2026-11-30"
+  },
+  {
+    "paperId": "2be5b99685756d744308b4a6be941c42fa80076e",
+    "title": "FluxLab: Creating 3D Printable Shape-Changing Devices with Integrated Deformation Sensing",
+    "url": "https://doi.org/10.1145/3731459.3773331",
+    "date": "2026-11-30"
+  },
+  {
+    "paperId": "e5d084222ce12df8987777790b4b4113af230a97",
+    "title": "iGripper: A Semi-Active Handheld Haptic VR Controller Based on Variable Stiffness Mechanism",
+    "url": "https://doi.org/10.1145/3706598.3714291",
+    "date": "2026-11-30"
+  },
+  {
+    "paperId": "3ccad3010b2d96fa409029608b151e01330b94a3",
+    "title": "A self-damping triboelectric tactile patch for self-powered wearable electronics",
+    "url": "https://doi.org/10.1016/j.esci.2024.100324",
+    "date": "2026-11-30"
+  },
+  {
+    "paperId": "c4d8b5d002cd26e25a5d0e567d05ce5dab915199",
+    "title": "A Flexible, Architected Soft Robotic Actuator for Motorized Extensional Motion",
+    "url": "https://doi.org/10.1002/aisy.202300866",
+    "date": "2026-11-30"
   }
 ]
