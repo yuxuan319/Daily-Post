@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "e38dcbdf77b0db4f250f5515463eba8a9e5344eb",
-    "title": "Microfluidic-enabled three-dimensional stretchable thermoelectrics",
-    "url": "https://doi.org/10.1038/s41528-025-00429-0",
-    "date": "2026-09-12"
-  },
-  {
-    "paperId": "741d7d88213eabaaeb4f1bf51b10844569c7c0af",
-    "title": "Aquatic Topological Liquid Crystal Gel Kirigami",
-    "url": "https://doi.org/10.1002/adfm.202512059",
-    "date": "2026-09-12"
-  },
-  {
-    "paperId": "34ea15e7c2ca71668bf3396aa00b6421bc0b6ce5",
-    "title": "Injection\u2010on\u2010Skin Granular Adhesive for Interactive Human\u2013Machine Interface",
-    "url": "https://doi.org/10.1002/adma.202307070",
-    "date": "2026-09-12"
-  },
-  {
-    "paperId": "164921532905e18a4e9a8c5c1abe734e1211db1d",
-    "title": "Recent Advances in 4D\u2010Printed Shape Memory Actuators",
-    "url": "https://doi.org/10.1002/marc.202401141",
-    "date": "2026-09-12"
-  },
-  {
-    "paperId": "a3dd4695849b4f2688e10c26e806fb30a1088545",
-    "title": "A Star\u2010Nose\u2010Inspired Bionic Soft Robot for Nonvisual Spatial Detection and Reconstruction",
-    "url": "https://doi.org/10.1002/aisy.202400601",
-    "date": "2026-09-12"
-  },
-  {
     "paperId": "c46fa939907b96c65a7941c68f757d84e9b994bc",
     "title": "Perceived Intensity of Pneumatic Vibrotactile Stimuli: Effects of Pressure, Frequency, and Stiffness",
     "url": "https://doi.org/10.1109/TOH.2025.3648538",
@@ -2398,5 +2368,35 @@
     "title": "A Flexible, Architected Soft Robotic Actuator for Motorized Extensional Motion",
     "url": "https://doi.org/10.1002/aisy.202300866",
     "date": "2026-11-30"
+  },
+  {
+    "paperId": "25c7761ae093327b1bc76870b9621d334c38d02d",
+    "title": "A Hybrid Haptic Device Integrating Pneumatic and Electromagnetic Actuators for Realistic Tactile Signal Feedback",
+    "url": "https://doi.org/10.1002/aisy.202400674",
+    "date": "2026-12-02"
+  },
+  {
+    "paperId": "8c5032df55202f71dbe67cdac263c487ad26ec42",
+    "title": "Enhancing antibody responses by multivalent antigen display on thymus-independent DNA origami scaffolds",
+    "url": "https://doi.org/10.1038/s41467-024-44869-0",
+    "date": "2026-12-02"
+  },
+  {
+    "paperId": "70204c1c184828799bc7cfde05461b9154456479",
+    "title": "Granular jamming for soft robotics: experiments and modelling of cyclic loading",
+    "url": "https://doi.org/10.1007/s43452-025-01176-9",
+    "date": "2026-12-02"
+  },
+  {
+    "paperId": "42f8cd50fb2faf24778cfd1c90d70126a3003be4",
+    "title": "Particles in Shape Memory Alloys Revisited: Effects on Functional and Structural Properties",
+    "url": "https://doi.org/10.1007/s40830-025-00547-8",
+    "date": "2026-12-02"
+  },
+  {
+    "paperId": "78079a7d0c16b669b379103a38e929c12142090a",
+    "title": "A robust near-field body area network based on coaxially-shielded textile metamaterial",
+    "url": "https://doi.org/10.1038/s41467-024-51061-x",
+    "date": "2026-12-02"
   }
 ]
