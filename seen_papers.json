@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "c46fa939907b96c65a7941c68f757d84e9b994bc",
-    "title": "Perceived Intensity of Pneumatic Vibrotactile Stimuli: Effects of Pressure, Frequency, and Stiffness",
-    "url": "https://doi.org/10.1109/TOH.2025.3648538",
-    "date": "2026-09-13"
-  },
-  {
-    "paperId": "1ca91fabde31b16e4f3f1bfb3943bec31de76200",
-    "title": "Info-Motion: Using the Metaphor of Plant Motion for Information Communication in Shape-changing Interface: Info-motion",
-    "url": "https://doi.org/10.1145/3623509.3633397",
-    "date": "2026-09-13"
-  },
-  {
-    "paperId": "eff0745fdae10edd3b97899d1889befa110deee1",
-    "title": "Teleoperation With Haptic Sensor-Aided Variable Impedance Control Based on Environment and Human Stiffness Estimation",
-    "url": "https://doi.org/10.1109/JSEN.2024.3369758",
-    "date": "2026-09-13"
-  },
-  {
-    "paperId": "596b05d76b69211070a2ffd890af55d2108ff91b",
-    "title": "Skin-attached haptic patch for versatile and augmented tactile interaction",
-    "url": "https://doi.org/10.1126/sciadv.adt4839",
-    "date": "2026-09-13"
-  },
-  {
-    "paperId": "50d0a4844a059d90700a98e25a8c8f251ada186b",
-    "title": "Soft Surfaced Vision-Based Tactile Sensing for Bipedal Robot Applications",
-    "url": "https://doi.org/10.1109/RoboSoft67810.2026.11522837",
-    "date": "2026-09-13"
-  },
-  {
     "paperId": "2258341d97b6bdbe17fa07aefda7133580e9f159",
     "title": "Predictive Thermal Feedback via an Encountered-Type Haptic Display",
     "url": "https://doi.org/10.1145/3746058.3758396",
@@ -2398,5 +2368,35 @@
     "title": "A robust near-field body area network based on coaxially-shielded textile metamaterial",
     "url": "https://doi.org/10.1038/s41467-024-51061-x",
     "date": "2026-12-02"
+  },
+  {
+    "paperId": "293f6fa51fcd28981952c1a5e89644130be3236a",
+    "title": "The Snail: A Wearable Actuated Prop to Simulate Grasp of Rigid and Soft Objects in Virtual Reality",
+    "url": "https://doi.org/10.1109/TOH.2025.3548478",
+    "date": "2026-12-03"
+  },
+  {
+    "paperId": "741d7d88213eabaaeb4f1bf51b10844569c7c0af",
+    "title": "Aquatic Topological Liquid Crystal Gel Kirigami",
+    "url": "https://doi.org/10.1002/adfm.202512059",
+    "date": "2026-12-03"
+  },
+  {
+    "paperId": "e668ff89a66fe687c162c4c7db1bd8e177948fc1",
+    "title": "VSTaI: Design and Characterization of Variable-Stiffness Tactile Interfaces Based on 3D-Printed Structured Fabrics",
+    "url": "https://doi.org/10.1007/978-3-032-32350-7_38",
+    "date": "2026-12-03"
+  },
+  {
+    "paperId": "91a825325551072dcc2c24de5fecb0b53d79dff1",
+    "title": "Chemically crosslinked flexible polymer phase change material with self-healing, self-adaptive, and shape-memory properties for thermal interface applications.",
+    "url": "https://doi.org/10.1016/j.jcis.2025.137831",
+    "date": "2026-12-03"
+  },
+  {
+    "paperId": "a3dd4695849b4f2688e10c26e806fb30a1088545",
+    "title": "A Star\u2010Nose\u2010Inspired Bionic Soft Robot for Nonvisual Spatial Detection and Reconstruction",
+    "url": "https://doi.org/10.1002/aisy.202400601",
+    "date": "2026-12-03"
   }
 ]
