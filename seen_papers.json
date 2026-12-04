@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "2258341d97b6bdbe17fa07aefda7133580e9f159",
-    "title": "Predictive Thermal Feedback via an Encountered-Type Haptic Display",
-    "url": "https://doi.org/10.1145/3746058.3758396",
-    "date": "2026-09-14"
-  },
-  {
-    "paperId": "417a58cbfd0c6fcdbc0a3e5b2e455a08c654deb0",
-    "title": "Origami-inspired soft fluidic actuation for minimally invasive large-area electrocorticography",
-    "url": "https://doi.org/10.1038/s41467-024-50597-2",
-    "date": "2026-09-14"
-  },
-  {
-    "paperId": "3da693b40dc7bf9fa342d06ee51538c6ddfcb0a4",
-    "title": "Hybrid-Driven Origami Gripper with Variable Stiffness and Finger Length",
-    "url": "https://doi.org/10.34133/cbsystems.0103",
-    "date": "2026-09-14"
-  },
-  {
-    "paperId": "5f28c9a378b5283998a6e881946b876f86710016",
-    "title": "Reconfigurable, Adhesive-Free, Wearable Skin Strain Device",
-    "url": "https://doi.org/10.1145/3594739.3610777",
-    "date": "2026-09-14"
-  },
-  {
-    "paperId": "f46c9db3189a5dc3d90404d1107445e91bfdb901",
-    "title": "Strain\u2010Activated Mechanical Metamaterial With Programmable Dual\u2010Phase Stiffness and Enhanced Energy Absorption",
-    "url": "https://doi.org/10.1002/admt.71216",
-    "date": "2026-09-14"
-  },
-  {
     "paperId": "bb260a80d23358766f877d5f8ec0a0d3c9dd0a6d",
     "title": "Soft Skin\u2010Attachable Haptic Interfaces for User\u2010Friendly Immersive Metaverse",
     "url": "https://doi.org/10.1002/admt.202502580",
@@ -2398,5 +2368,35 @@
     "title": "A Star\u2010Nose\u2010Inspired Bionic Soft Robot for Nonvisual Spatial Detection and Reconstruction",
     "url": "https://doi.org/10.1002/aisy.202400601",
     "date": "2026-12-03"
+  },
+  {
+    "paperId": "80b98ad473acd5b99466905d5eecac7d219c6526",
+    "title": "Simple and Effective Patterning Method of Liquid\u2010Metal\u2010Infused Sponge Electrode for Fabricating 3D Stretchable Electronics",
+    "url": "https://doi.org/10.1002/admt.202301589",
+    "date": "2026-12-04"
+  },
+  {
+    "paperId": "b5a1638a0fc3795545303867251006a5d8b1b0f9",
+    "title": "A fully integrated breathable haptic textile",
+    "url": "https://doi.org/10.1126/sciadv.adq9575",
+    "date": "2026-12-04"
+  },
+  {
+    "paperId": "300587ac34dc1ecce4984c88ee84471fd1b06f78",
+    "title": "Spatial tactile localization depends on sensorimotor binding: preliminary evidence from virtual reality",
+    "url": "https://doi.org/10.3389/fnhum.2024.1354633",
+    "date": "2026-12-04"
+  },
+  {
+    "paperId": "b3869ab844620dc9a12585551700b72099ad7754",
+    "title": "LSTM-Based Self-Sensing Application of Shape Memory Alloy Wire Actuators Under Practical Loading Conditions",
+    "url": "https://doi.org/10.1007/s40830-024-00506-9",
+    "date": "2026-12-04"
+  },
+  {
+    "paperId": "ad6962df11d2e081ebe3d72da14cf8f5494a74b7",
+    "title": "Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation",
+    "url": "https://doi.org/10.1109/ICRA57385.2026.11695850",
+    "date": "2026-12-04"
   }
 ]
