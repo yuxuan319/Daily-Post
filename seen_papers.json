@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "bb260a80d23358766f877d5f8ec0a0d3c9dd0a6d",
-    "title": "Soft Skin\u2010Attachable Haptic Interfaces for User\u2010Friendly Immersive Metaverse",
-    "url": "https://doi.org/10.1002/admt.202502580",
-    "date": "2026-09-15"
-  },
-  {
-    "paperId": "3740c86e3e4e09c2df14d3614bd7636a2600c82e",
-    "title": "From Origami to Bistable and Laminate Structures: A Review for Multifunctional Applications from Structural Perspective of Shape\u2010Changing Structures",
-    "url": "https://doi.org/10.1002/aisy.202500505",
-    "date": "2026-09-15"
-  },
-  {
-    "paperId": "bdec922222a4db9347afad3281cbbbe3caed90fa",
-    "title": "Soft Gripper With Movable Variable Stiffness Mechanism and Embedded Soft Sensors for Adaptive Grasping Strategies",
-    "url": "https://doi.org/10.1109/LRA.2025.3534058",
-    "date": "2026-09-15"
-  },
-  {
-    "paperId": "37ba9b93f200a985ff64bb1dc8f15b6cf9238ffc",
-    "title": "Ensemble-Based Machine Learning Prediction of the Temperature-Induced Properties of Ti-Based High-Temperature Shape Memory Alloy",
-    "url": "https://doi.org/10.1007/s40830-025-00557-6",
-    "date": "2026-09-15"
-  },
-  {
-    "paperId": "0cd28459f0c208d456b5bb6e90fecf4c8f6ded40",
-    "title": "Auxetic cTPU Soft Strain Sensor Augmented with Artificial Intelligence for Human Gait Analytics",
-    "url": "https://doi.org/10.1109/ICHMS65439.2025.11154316",
-    "date": "2026-09-15"
-  },
-  {
     "paperId": "43d923d48eadc4e1363293f5e0aa4fd8fece5b85",
     "title": "A Powerful Customized Fabric-Based Soft Robotic Glove for Assistance and Rehabilitation",
     "url": "https://doi.org/10.1109/ICORR66766.2025.11063169",
@@ -2398,5 +2368,35 @@
     "title": "Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation",
     "url": "https://doi.org/10.1109/ICRA57385.2026.11695850",
     "date": "2026-12-04"
+  },
+  {
+    "paperId": "256cedfe23b18bd3faf32a8198b7f3ea5ff82d18",
+    "title": "Room\u2010Temperature, High\u2010Resolution Soft Anisotropic Conductive Film for Electrical Interfacing in Stretchable Electronics",
+    "url": "https://doi.org/10.1002/adfm.202516217",
+    "date": "2026-12-05"
+  },
+  {
+    "paperId": "daebbbe5c543674714f483f90589d322a32bd467",
+    "title": "A Review of Multimaterial Additively Manufactured Electronics and 4-D Printing/Origami Shape-Memory Devices: Design, Fabrication, and Implementation",
+    "url": "https://doi.org/10.1109/JPROC.2024.3471849",
+    "date": "2026-12-05"
+  },
+  {
+    "paperId": "8e75aabc1dea631940c0cb11ee07206147a2137a",
+    "title": "Secure Body-Centric Internet of Things Networks: Physical Layer Security versus Covert Communication",
+    "url": "https://doi.org/10.1109/TWC.2024.3395749",
+    "date": "2026-12-05"
+  },
+  {
+    "paperId": "a989ea1f4bbd8470b5a4570fa13964f6a294c835",
+    "title": "4D Printing Micelle-enhanced Shape Memory Polymer for Minimally Invasive Implant",
+    "url": "https://doi.org/10.1007/s10118-025-3423-6",
+    "date": "2026-12-05"
+  },
+  {
+    "paperId": "898d6e66aeb51508ca792d2e757c8a33d3cfe04e",
+    "title": "Funabot-Sleeve: A Wearable Device Employing McKibben Artificial Muscles for Haptic Sensation in the Forearm",
+    "url": "https://doi.org/10.1109/LRA.2025.3528229",
+    "date": "2026-12-05"
   }
 ]
