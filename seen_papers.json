@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "43d923d48eadc4e1363293f5e0aa4fd8fece5b85",
-    "title": "A Powerful Customized Fabric-Based Soft Robotic Glove for Assistance and Rehabilitation",
-    "url": "https://doi.org/10.1109/ICORR66766.2025.11063169",
-    "date": "2026-09-16"
-  },
-  {
-    "paperId": "ba3ceffef5c1570c563dd807aef0c922a6622670",
-    "title": "Rationally designed multimeric nanovaccines using icosahedral DNA origami for display of SARS-CoV-2 receptor binding domain",
-    "url": "https://doi.org/10.1038/s41467-024-53937-4",
-    "date": "2026-09-16"
-  },
-  {
-    "paperId": "f81194939b15d458fa21558a4d097e6867be14ec",
-    "title": "EMG-Based Variable Impedance Control for Enhanced Haptic Feedback in Real-Time Material Recognition",
-    "url": "https://doi.org/10.1109/TOH.2024.3524023",
-    "date": "2026-09-16"
-  },
-  {
-    "paperId": "5005f8f7c0d08b9e25a6a9651a9c0680bf7283f1",
-    "title": "Wet\u2010Spinning Carbon Nanotube/Shape Memory Polymer Composite Fibers with High Actuation Stress and Predesigned Shape Change",
-    "url": "https://doi.org/10.1002/advs.202404913",
-    "date": "2026-09-16"
-  },
-  {
-    "paperId": "3384d27cb7e07b142b6495f0d88507d59083ee37",
-    "title": "PopTouch: A Submillimeter Thick Dynamically Reconfigured Haptic Interface with Pressable Buttons",
-    "url": "https://doi.org/10.1002/adma.202307636",
-    "date": "2026-09-16"
-  },
-  {
     "paperId": "06c53cd664f589f7c9f08197de047fcef8d1307d",
     "title": "Ultra-Stretchable, Tough, and Self-Healing Polyurethane with Tunable Microphase Separation for Flexible Wearable Electronics",
     "url": "https://doi.org/10.1016/j.nanoen.2025.110908",
@@ -2398,5 +2368,35 @@
     "title": "Funabot-Sleeve: A Wearable Device Employing McKibben Artificial Muscles for Haptic Sensation in the Forearm",
     "url": "https://doi.org/10.1109/LRA.2025.3528229",
     "date": "2026-12-05"
+  },
+  {
+    "paperId": "16d63041bdeec1458f3d2e5fbf5aac809f6435ea",
+    "title": "H\u2010PME: Development of a Robot Skin Using Halbach Array Permanent Magnet Elastomer",
+    "url": "https://doi.org/10.1002/aisy.202400325",
+    "date": "2026-12-06"
+  },
+  {
+    "paperId": "1ca91fabde31b16e4f3f1bfb3943bec31de76200",
+    "title": "Info-Motion: Using the Metaphor of Plant Motion for Information Communication in Shape-changing Interface: Info-motion",
+    "url": "https://doi.org/10.1145/3623509.3633397",
+    "date": "2026-12-06"
+  },
+  {
+    "paperId": "5e7696c553a35126b95b80e1a2a77154617888aa",
+    "title": "Simple fabrication of high-sensitivity capacitive tactile sensor based on a polydimethylsiloxane dielectric layer using a biomimetic gray kangaroo leg structure",
+    "url": "https://doi.org/10.1088/1361-6463/ad2b24",
+    "date": "2026-12-06"
+  },
+  {
+    "paperId": "1e0c831b1d34b1e7c5922d1d20b7dfa1c762a851",
+    "title": "Reconfigurable 4D printing via mechanically robust covalent adaptable network shape memory polymer",
+    "url": "https://doi.org/10.1126/sciadv.adl4387",
+    "date": "2026-12-06"
+  },
+  {
+    "paperId": "f560b8995651bb1c71ee2f37e8f5a665b6557b44",
+    "title": "Spatio-Temporal Control of Vibrotactile Stimulation on OLED Displays With Inverse Filtering",
+    "url": "https://doi.org/10.1109/TOH.2026.3714920",
+    "date": "2026-12-06"
   }
 ]
