@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "06c53cd664f589f7c9f08197de047fcef8d1307d",
-    "title": "Ultra-Stretchable, Tough, and Self-Healing Polyurethane with Tunable Microphase Separation for Flexible Wearable Electronics",
-    "url": "https://doi.org/10.1016/j.nanoen.2025.110908",
-    "date": "2026-09-17"
-  },
-  {
-    "paperId": "38859941070a050754b476e9bfceea1e180cfe11",
-    "title": "Optical Micro/Nanofiber Enabled Multiaxial Force Sensor for Tactile Visualization and Human\u2013Machine Interface",
-    "url": "https://doi.org/10.1002/advs.202404343",
-    "date": "2026-09-17"
-  },
-  {
-    "paperId": "0b1f468a783596c0a8865fa5f611bc53594dddc4",
-    "title": "Hydrogel\u2010Based 3D\u2010Printable Stretchable Pressure Sensor",
-    "url": "https://doi.org/10.1002/admt.202501019",
-    "date": "2026-09-17"
-  },
-  {
-    "paperId": "23e761daea2bdff4ad36d5a2099892dc07695baf",
-    "title": "4D-Printed Shape Memory Polymer Composites: Innovations in Smart Structures, Processing Strategies, and Application Prospects",
-    "url": "https://doi.org/10.1021/acsapm.5c02816",
-    "date": "2026-09-17"
-  },
-  {
-    "paperId": "41b2e4fc3dd9c453fe3e7678370e7bce5ee9a01c",
-    "title": "High\u2010Compliance, Self\u2010Sustained Flexible Thermoelectric Systems for Wearable Biosignal Tracking and Tactile Feedback",
-    "url": "https://doi.org/10.1002/adfm.75016",
-    "date": "2026-09-17"
-  },
-  {
     "paperId": "38229d31e96f1eff5915cd39c1d31c3a1f77f9b0",
     "title": "A skin-inspired, capacitive array for tactile modulus detection via a scalable rigid-island architecture",
     "url": "https://doi.org/10.1038/s41528-025-00503-7",
@@ -2398,5 +2368,35 @@
     "title": "Spatio-Temporal Control of Vibrotactile Stimulation on OLED Displays With Inverse Filtering",
     "url": "https://doi.org/10.1109/TOH.2026.3714920",
     "date": "2026-12-06"
+  },
+  {
+    "paperId": "5fe46a1966eac9c77a6a89ac619439acabba1980",
+    "title": "On\u2010Skin Wireless Vibratory Interfaces by Stretchable Multilayer Circuits",
+    "url": "https://doi.org/10.1002/admi.70679",
+    "date": "2026-12-07"
+  },
+  {
+    "paperId": "109a42c38c986e7ea0c522e8f0726d852e7146e4",
+    "title": "Tunable Tactile Synapses Enabled by Erasable Doping in Iongel\u2010Gated Nanotube Network Transistors",
+    "url": "https://doi.org/10.1002/adfm.202423030",
+    "date": "2026-12-07"
+  },
+  {
+    "paperId": "bc7e70fbd447ee9249d6afe8b925028149e4601f",
+    "title": "HaPet: A desktop-level hemispherical encountered-type haptic display providing visuo-haptic feedback in virtual reality",
+    "url": "https://doi.org/10.1145/3758871.3758880",
+    "date": "2026-12-07"
+  },
+  {
+    "paperId": "6b8452cdb28d619425f16b7960ddb01ed246fe69",
+    "title": "Displaying Tactile Sensation by SMA-Driven Vibration and Controlled Temperature for Cutaneous Sensation Assessment",
+    "url": "https://doi.org/10.3390/act13110463",
+    "date": "2026-12-07"
+  },
+  {
+    "paperId": "f26decc212ca06e511f3e14861aeb6604b5c6d8b",
+    "title": "Skin-integrated haptic interface system based on a stretchable pressure sensor array for wireless tactile visualization applications",
+    "url": "https://doi.org/10.1016/j.nanoen.2025.110911",
+    "date": "2026-12-07"
   }
 ]
