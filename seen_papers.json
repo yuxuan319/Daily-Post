@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "38229d31e96f1eff5915cd39c1d31c3a1f77f9b0",
-    "title": "A skin-inspired, capacitive array for tactile modulus detection via a scalable rigid-island architecture",
-    "url": "https://doi.org/10.1038/s41528-025-00503-7",
-    "date": "2026-09-18"
-  },
-  {
-    "paperId": "bc2e9e974ccbe88b9ff462afc0ffc0cf1c716ef5",
-    "title": "Embrogami: Shape-Changing Textiles with Machine Embroidery",
-    "url": "https://doi.org/10.1145/3654777.3676431",
-    "date": "2026-09-18"
-  },
-  {
-    "paperId": "f82085b515eeb875980ec898a62264b0735fe988",
-    "title": "Stiffness and Interface Engineered Soft Electronics with Large\u2010Scale Robust Deformability",
-    "url": "https://doi.org/10.1002/adma.202407886",
-    "date": "2026-09-18"
-  },
-  {
-    "paperId": "79ae9641e0a6b2facff52cb4484479c41132175d",
-    "title": "Enabling Tunable Stiffness, Adhesive Grasping, and Interaction-Driven Reconfiguration: A Shape-Memory-Polymer-Enhanced Fin-Ray Gripper",
-    "url": "https://doi.org/10.1177/21695172251381461",
-    "date": "2026-09-18"
-  },
-  {
-    "paperId": "f890029a9592b572d17ce346b3eef9b7a5366323",
-    "title": "Exploring wave propagation and attenuation in a metamaterial bar using dual-action vibration absorber with multifrequency resonators",
-    "url": "https://doi.org/10.1080/15397734.2024.2320745",
-    "date": "2026-09-18"
-  },
-  {
     "paperId": "9b9a3e5ca4d1eaf14ce408b75bfa37a3ec897aef",
     "title": "Bioinspired interfacial engineering for highly stretchable electronics",
     "url": "https://doi.org/10.1038/s41467-025-56502-9",
@@ -2398,5 +2368,35 @@
     "title": "Skin-integrated haptic interface system based on a stretchable pressure sensor array for wireless tactile visualization applications",
     "url": "https://doi.org/10.1016/j.nanoen.2025.110911",
     "date": "2026-12-07"
+  },
+  {
+    "paperId": "157e22dcecb2dac91e68e0ef73de131c2f3873e0",
+    "title": "Silicone-Based Haptic Interfaces: Enhancing Multimodal Interactions through Pneumatic Tactile Feedback",
+    "url": "https://doi.org/10.1109/IHMSC62065.2024.00039",
+    "date": "2026-12-08"
+  },
+  {
+    "paperId": "ba3ceffef5c1570c563dd807aef0c922a6622670",
+    "title": "Rationally designed multimeric nanovaccines using icosahedral DNA origami for display of SARS-CoV-2 receptor binding domain",
+    "url": "https://doi.org/10.1038/s41467-024-53937-4",
+    "date": "2026-12-08"
+  },
+  {
+    "paperId": "d0abb5d68c525b88b5c428704beac8010953d650",
+    "title": "Optimizing Curve-Based Selection with On-Body Surfaces in Virtual Environments",
+    "url": "https://doi.org/10.1145/3706599.3719908",
+    "date": "2026-12-08"
+  },
+  {
+    "paperId": "1671165ab6f4aa7aef350e6e88be4a4c8835e73a",
+    "title": "3D Reconfigurable Display Devices Enabled by a Composite Emissive Layer with Integrated Electroluminescent and Shape\u2010Memory Functions",
+    "url": "https://doi.org/10.1002/adfm.77845",
+    "date": "2026-12-08"
+  },
+  {
+    "paperId": "731585c0b8c3b1384667174f17c4893ce1437b4f",
+    "title": "Optical micro/nanofiber enabled tactile sensors and soft actuators: A review",
+    "url": "https://doi.org/10.29026/oes.2024.240005",
+    "date": "2026-12-08"
   }
 ]
