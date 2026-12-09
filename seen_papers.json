@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "9b9a3e5ca4d1eaf14ce408b75bfa37a3ec897aef",
-    "title": "Bioinspired interfacial engineering for highly stretchable electronics",
-    "url": "https://doi.org/10.1038/s41467-025-56502-9",
-    "date": "2026-09-19"
-  },
-  {
-    "paperId": "3226698f52c0a36a4d7c28f18862c9c32be6f15c",
-    "title": "ThreadTessel: A Modularized Tangible Toolkit Leveraging Origami Tessellation for Designing Thread-actuated Shape-changing Structures",
-    "url": "https://doi.org/10.1145/3689050.3704929",
-    "date": "2026-09-19"
-  },
-  {
-    "paperId": "0debc788a05bde4c762fd2218ad9e4181e8ad019",
-    "title": "A Soft Variable Stiffness Gripper with Magnetorheological Fluids for Robust and Reliable Grasping",
-    "url": "https://doi.org/10.1109/LRA.2024.3382424",
-    "date": "2026-09-19"
-  },
-  {
-    "paperId": "c7a26489f8c8c9e1b02c7b8be94363ecf98a267c",
-    "title": "Post-processing treatment of Wire Arc Additive Manufactured NiTi shape memory alloy using laser shock peening process: a study on tensile behavior and fractography analysis",
-    "url": "https://doi.org/10.1007/s00170-025-15058-0",
-    "date": "2026-09-19"
-  },
-  {
-    "paperId": "c82754b63788648529ba0f6f43ba7c489299efe4",
-    "title": "Architected Design and Fabrication of Soft Mechanical Metamaterials",
-    "url": "https://doi.org/10.1002/aisy.202400514",
-    "date": "2026-09-19"
-  },
-  {
     "paperId": "30b3c35dcc55650cdbb071be7ee4f79f2fa76005",
     "title": "Creep-free polyelectrolyte elastomer for drift-free iontronic sensing",
     "url": "https://doi.org/10.1038/s41563-024-01848-6",
@@ -2398,5 +2368,35 @@
     "title": "Optical micro/nanofiber enabled tactile sensors and soft actuators: A review",
     "url": "https://doi.org/10.29026/oes.2024.240005",
     "date": "2026-12-08"
+  },
+  {
+    "paperId": "77b730645d9c3e204c07fa9f764f48efb02c8104",
+    "title": "Origami-Inspired Vibrotactile Actuator (OriVib): Design and Characterization",
+    "url": "https://doi.org/10.1109/TOH.2023.3348189",
+    "date": "2026-12-09"
+  },
+  {
+    "paperId": "392684c2cdb4b485a11077cb91b56e79a419b85a",
+    "title": "TacSuit: A Wearable Large-Area, Bioinspired Multimodal Tactile Skin for Collaborative Robots",
+    "url": "https://doi.org/10.1109/TIE.2023.3253921",
+    "date": "2026-12-09"
+  },
+  {
+    "paperId": "ab989b80e6644d258cd4397e564b0e2ac5ac060b",
+    "title": "A Woven Soft Wrist-Gripper Composite End-Effector with Variable Stiffness: Design, Modeling, and Characterization",
+    "url": "https://doi.org/10.3390/machines13111042",
+    "date": "2026-12-09"
+  },
+  {
+    "paperId": "3ef6b1a499635dcd75b3d9403c8d9edb2ccec9ab",
+    "title": "TActiLE: Tiny Active LEarning for wearable devices",
+    "url": "https://doi.org/10.1109/IJCNN64981.2025.11229191",
+    "date": "2026-12-09"
+  },
+  {
+    "paperId": "bada194de3eb4bc00eb78a1e83b80b7773756b0f",
+    "title": "Studying the Perception of Vibrotactile Stimulation on the Arm via a Modular Wearable Sleeve",
+    "url": "https://doi.org/10.1109/WHC64065.2025.11123226",
+    "date": "2026-12-09"
   }
 ]
