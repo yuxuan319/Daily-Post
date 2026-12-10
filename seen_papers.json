@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "30b3c35dcc55650cdbb071be7ee4f79f2fa76005",
-    "title": "Creep-free polyelectrolyte elastomer for drift-free iontronic sensing",
-    "url": "https://doi.org/10.1038/s41563-024-01848-6",
-    "date": "2026-09-20"
-  },
-  {
-    "paperId": "5c9c866a57785a3ae662a8a1c31c4916eec1f2f4",
-    "title": "Deformable materials and structures in wearable haptic interfaces",
-    "url": "https://doi.org/10.1038/s41578-025-00877-0",
-    "date": "2026-09-20"
-  },
-  {
-    "paperId": "c25a66e043a40ca799bc97be0b2efdc6aec88259",
-    "title": "Universal Jamming Gripper: Experimental Analysis on Envelope and Granular Materials",
-    "url": "https://doi.org/10.3390/machines12010052",
-    "date": "2026-09-20"
-  },
-  {
-    "paperId": "85783c6485d75d819b0721c7561ba69f5f12ec66",
-    "title": "Fingertip haptic interaction via a serpentine SMA actuator for VR/AR and assistive technologies",
-    "url": "https://doi.org/10.1007/s40843-025-3896-7",
-    "date": "2026-09-20"
-  },
-  {
-    "paperId": "06436fdef0667440684903693210e6e22131eaa9",
-    "title": "Wearable microfluidic biosensors with haptic feedback for continuous monitoring of hydration biomarkers in workers",
-    "url": "https://doi.org/10.1038/s41746-025-01466-9",
-    "date": "2026-09-20"
-  },
-  {
     "paperId": "c31a65a906ac6503b1b27dffa553eab73be5f3c7",
     "title": "Connective tissue inspired elastomer-based hydrogel for artificial skin via radiation-indued penetrating polymerization",
     "url": "https://doi.org/10.1038/s41467-024-44949-1",
@@ -2398,5 +2368,35 @@
     "title": "Studying the Perception of Vibrotactile Stimulation on the Arm via a Modular Wearable Sleeve",
     "url": "https://doi.org/10.1109/WHC64065.2025.11123226",
     "date": "2026-12-09"
+  },
+  {
+    "paperId": "0bddf030edfe5032538fa61dfd1847f0d953478c",
+    "title": "Recyclable and Binder\u2010Free EGaIn\u2013Carbon Liquid Metal Composite: A Sustainable Approach for High\u2010Performance Stretchable Electronics, Thermal\u2010Interfacing and EMI\u2010Shielding",
+    "url": "https://doi.org/10.1002/admt.202502405",
+    "date": "2026-12-10"
+  },
+  {
+    "paperId": "417a58cbfd0c6fcdbc0a3e5b2e455a08c654deb0",
+    "title": "Origami-inspired soft fluidic actuation for minimally invasive large-area electrocorticography",
+    "url": "https://doi.org/10.1038/s41467-024-50597-2",
+    "date": "2026-12-10"
+  },
+  {
+    "paperId": "36751f8fa529b9980c28ab2832ba2f4fb6234c75",
+    "title": "Two\u2010Way Shape Memory Polymer Composite Gripper for Adaptive Robotic Applications",
+    "url": "https://doi.org/10.1002/admt.202500614",
+    "date": "2026-12-10"
+  },
+  {
+    "paperId": "b1beee0e32d76e9b1e49c4e1be3c9d4aaeba5fde",
+    "title": "Four-Dimensional Printing of Shape Memory Polymers for Biomedical Applications: Advances in DLP and SLA Manufacturing",
+    "url": "https://doi.org/10.3390/polym18010024",
+    "date": "2026-12-10"
+  },
+  {
+    "paperId": "e4e207dc1d419cd6cf2fabf06738117bf4254249",
+    "title": "Multimodal Haptic Feedback for Virtual Collisions Combining Vibrotactile and Electrical Muscle Stimulation",
+    "url": "https://doi.org/10.1109/TOH.2024.3354268",
+    "date": "2026-12-10"
   }
 ]
