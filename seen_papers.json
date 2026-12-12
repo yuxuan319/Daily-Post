@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "2d2081142aca4e3ea42076ce6c63c1cb83596322",
-    "title": "High Thermal Conductivity of Liquid Crystal Elastomer for Stress\u2010Less Flexible Perovskite Solar Cells",
-    "url": "https://doi.org/10.1002/adfm.202405250",
-    "date": "2026-09-22"
-  },
-  {
-    "paperId": "e33781dfe99ecbac511996e777bdfaa266f87cac",
-    "title": "A Multifunctional Flexible Tactile Sensor for Simultaneous Pressure, Temperature, and Material Recognition",
-    "url": "https://doi.org/10.1002/adfm.202521585",
-    "date": "2026-09-22"
-  },
-  {
-    "paperId": "a13e763191484df60cf4eb3fc6094ab5321f6001",
-    "title": "All-fiber anti-jamming capacitive pressure sensors based on liquid metals",
-    "url": "https://doi.org/10.1007/s12598-024-03071-3",
-    "date": "2026-09-22"
-  },
-  {
-    "paperId": "1ece3546aa4c449f063578461d206cf0670249ba",
-    "title": "SMA-TENG Actuator with Tactile Sensing Capability",
-    "url": "https://doi.org/10.1109/IROS60139.2025.11246367",
-    "date": "2026-09-22"
-  },
-  {
-    "paperId": "0f353a857aa3f0fa905139b6c6d5df53448da704",
-    "title": "MagSnap: Electromagnetically Controlled Bistable Transition Dynamics for Expressive Tactile Feedback",
-    "url": "https://doi.org/10.1145/3772363.3799080",
-    "date": "2026-09-22"
-  },
-  {
     "paperId": "06730834100b15e19d26175b70a751d9cd915eac",
     "title": "Soft tactile chip with in-situ sensing for haptic rendering and reverse feedback enhanced gross to fine teleoperation",
     "url": "https://doi.org/10.1038/s41467-026-73000-8",
@@ -2398,5 +2368,35 @@
     "title": "Mechanical self-adaptive porous valve relying on surface tension for energy harvesting from low-flux bubbles",
     "url": "https://doi.org/10.1038/s41467-025-66500-6",
     "date": "2026-12-11"
+  },
+  {
+    "paperId": "196f7d654181bcef5ecb666722b70cffd16c2198",
+    "title": "Hybrid Haptic Glove Incorporating Multilayer Soft Electronics for Contact Detection and Texture Discrimination",
+    "url": "https://doi.org/10.1002/admt.71494",
+    "date": "2026-12-12"
+  },
+  {
+    "paperId": "51f48962b3877d98bbad1f678a7367fe2042c9f8",
+    "title": "Haptic Interface With Force and Torque Feedback for Robot-Assisted Endovascular Catheterization",
+    "url": "https://doi.org/10.1109/TMECH.2023.3290492",
+    "date": "2026-12-12"
+  },
+  {
+    "paperId": "acf8645ce335c807c17d412ead6f3ba766778b9b",
+    "title": "Empowering Particle Jamming Soft Gripper with Tactility via Stretchable Optoelectronic Sensing Skin",
+    "url": "https://doi.org/10.1002/aisy.202400285",
+    "date": "2026-12-12"
+  },
+  {
+    "paperId": "7f727506d08b4a6f453a05e541b356c06a1a470e",
+    "title": "Mechanism of reducing rebound in NiTi/Al\u2013Mg impact welding by changing local morphology: experiment and simulation",
+    "url": "https://doi.org/10.1007/s43452-025-01275-7",
+    "date": "2026-12-12"
+  },
+  {
+    "paperId": "4373451ebf607de25f999689e8d7da5bbb3087a6",
+    "title": "Multistable nonlinear energy sinks: a state-of-the-art review",
+    "url": "https://doi.org/10.1007/s40435-025-01911-3",
+    "date": "2026-12-12"
   }
 ]
