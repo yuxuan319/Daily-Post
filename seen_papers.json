@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "973fe6f46f691f2757947e61143d946a389d29f9",
-    "title": "Mechanotransducing Organic Electrochemical Diode for Crosstalk\u2010Inhibited Artificial Skin",
-    "url": "https://doi.org/10.1002/adfm.202519881",
-    "date": "2026-09-25"
-  },
-  {
-    "paperId": "8d19d0b985e89ba95de0e34d13566cf885f30bb5",
-    "title": "Origami Twist\u2010Inspired Microbuilding Blocks for Multifunctional Shape\u2010Morphing Micromachines",
-    "url": "https://doi.org/10.1002/adfm.202517157",
-    "date": "2026-09-25"
-  },
-  {
-    "paperId": "17d3323864db66ee112796d72175d6a5ccaeef92",
-    "title": "Enhancing dexterity: Soft pneumatic actuation utilizing granular jamming for a human finger flexo-extension",
-    "url": "https://doi.org/10.1017/wtc.2024.29",
-    "date": "2026-09-25"
-  },
-  {
-    "paperId": "478a5c54235f0339ffaf79fc44b6223b6f4a62e6",
-    "title": "Shape Memory Elastomers: A Review of Molecular Structures, Stimulus Mechanisms, and Emerging Applications",
-    "url": "https://doi.org/10.1021/polymscitech.4c00035",
-    "date": "2026-09-25"
-  },
-  {
-    "paperId": "91201fef3c831bc7f47257665b19b621a48fdc37",
-    "title": "Cutaneous Electrohydraulic (CUTE) Wearable Devices for Pleasant Broad\u2010Bandwidth Haptic Cues",
-    "url": "https://doi.org/10.1002/advs.202402461",
-    "date": "2026-09-25"
-  },
-  {
     "paperId": "fb1afc9cfd8c47d0f314b701007c3731764767a5",
     "title": "A universal method for constructing stretchable and conductive connections in flexible electronics",
     "url": "https://doi.org/10.1038/s41528-025-00449-w",
@@ -2398,5 +2368,35 @@
     "title": "Vibration control of graphene-origami-enabled meta-material beams with magnetostrictive coatings under temperature gradient",
     "url": "https://doi.org/10.1007/s00707-023-03823-9",
     "date": "2026-12-15"
+  },
+  {
+    "paperId": "36143d92b66f409ec94dcc967667826be90f8307",
+    "title": "A sense-drive-feedback integrated soft tactile actuator for bionic flytrap with high sensitivity, large deformation, and low-power consumption",
+    "url": "https://doi.org/10.1016/j.cej.2024.153123",
+    "date": "2026-12-16"
+  },
+  {
+    "paperId": "f38b4d41f62a7d377bf19c2fb6ae9d1cf3e40934",
+    "title": "Haptic interface with multimodal tactile sensing and feedback for human\u2013robot interaction",
+    "url": "https://doi.org/10.1186/s40486-024-00199-w",
+    "date": "2026-12-16"
+  },
+  {
+    "paperId": "fa7b61522a9b5489dfb66d750be500dc9baef17b",
+    "title": "Bioinspired Soft Tube-Foot Array With Variable Stiffness: Design, Characterization, and Application",
+    "url": "https://doi.org/10.1109/TMECH.2023.3317576",
+    "date": "2026-12-16"
+  },
+  {
+    "paperId": "85783c6485d75d819b0721c7561ba69f5f12ec66",
+    "title": "Fingertip haptic interaction via a serpentine SMA actuator for VR/AR and assistive technologies",
+    "url": "https://doi.org/10.1007/s40843-025-3896-7",
+    "date": "2026-12-16"
+  },
+  {
+    "paperId": "50d0a4844a059d90700a98e25a8c8f251ada186b",
+    "title": "Soft Surfaced Vision-Based Tactile Sensing for Bipedal Robot Applications",
+    "url": "https://doi.org/10.1109/RoboSoft67810.2026.11522837",
+    "date": "2026-12-16"
   }
 ]
