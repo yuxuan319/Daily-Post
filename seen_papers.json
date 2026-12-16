@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "fb1afc9cfd8c47d0f314b701007c3731764767a5",
-    "title": "A universal method for constructing stretchable and conductive connections in flexible electronics",
-    "url": "https://doi.org/10.1038/s41528-025-00449-w",
-    "date": "2026-09-26"
-  },
-  {
-    "paperId": "bfeb9923146ecb496427e16ffdbdcfca8e5bc4c3",
-    "title": "Programmable and Surface\u2010Conformable Origami Design for Thermoelectric Devices",
-    "url": "https://doi.org/10.1002/advs.202309052",
-    "date": "2026-09-26"
-  },
-  {
-    "paperId": "8dcc3ade7deec5000df6363dac16cab49928a9ca",
-    "title": "A Multi-line Refreshable Braille Device using a Variable Stiffness Polymer and Stretchable Joule Heating Electrodes",
-    "url": "https://doi.org/10.1109/TOH.2026.3681194",
-    "date": "2026-09-26"
-  },
-  {
-    "paperId": "f12de9c01d70f399e3036912a2d536f7204c869d",
-    "title": "A review of electro-active shape memory polymer composites: Materials engineering strategies for shape memory enhancement",
-    "url": "https://doi.org/10.1016/j.eurpolymj.2024.112861",
-    "date": "2026-09-26"
-  },
-  {
-    "paperId": "84c83d25ba5432fdc36de8cccc948ccde64c991e",
-    "title": "A Soft Robot Tactile Finger Using Oxidation-Reduction Graphene\u2013Polyurethane Conductive Sponge",
-    "url": "https://doi.org/10.3390/mi15050628",
-    "date": "2026-09-26"
-  },
-  {
     "paperId": "888bb9f3d091089338ac843a118b0f0679533fb3",
     "title": "Stretchable all-gel organic electrochemical transistors",
     "url": "https://doi.org/10.1038/s41467-025-59240-0",
@@ -2397,6 +2367,36 @@
     "paperId": "50d0a4844a059d90700a98e25a8c8f251ada186b",
     "title": "Soft Surfaced Vision-Based Tactile Sensing for Bipedal Robot Applications",
     "url": "https://doi.org/10.1109/RoboSoft67810.2026.11522837",
+    "date": "2026-12-16"
+  },
+  {
+    "paperId": "bb260a80d23358766f877d5f8ec0a0d3c9dd0a6d",
+    "title": "Soft Skin\u2010Attachable Haptic Interfaces for User\u2010Friendly Immersive Metaverse",
+    "url": "https://doi.org/10.1002/admt.202502580",
+    "date": "2026-12-16"
+  },
+  {
+    "paperId": "358f592dae89e289a0fe59680f36525b05f05eb3",
+    "title": "TactPrint: 3D Printing Lattice-based Tactile Displays with Optimized and Local Vibration",
+    "url": "https://doi.org/10.1145/3613905.3648665",
+    "date": "2026-12-16"
+  },
+  {
+    "paperId": "a13e763191484df60cf4eb3fc6094ab5321f6001",
+    "title": "All-fiber anti-jamming capacitive pressure sensors based on liquid metals",
+    "url": "https://doi.org/10.1007/s12598-024-03071-3",
+    "date": "2026-12-16"
+  },
+  {
+    "paperId": "f61e86ba80ff19511e585f7acf2a056c7d92252b",
+    "title": "Interface stress transfer model and modulus parameter equivalence method for composite materials embedded with tensile pre-strain shape memory alloy fibers",
+    "url": "https://doi.org/10.1371/journal.pone.0302729",
+    "date": "2026-12-16"
+  },
+  {
+    "paperId": "f890029a9592b572d17ce346b3eef9b7a5366323",
+    "title": "Exploring wave propagation and attenuation in a metamaterial bar using dual-action vibration absorber with multifrequency resonators",
+    "url": "https://doi.org/10.1080/15397734.2024.2320745",
     "date": "2026-12-16"
   }
 ]
