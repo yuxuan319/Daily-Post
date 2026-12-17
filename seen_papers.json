@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "888bb9f3d091089338ac843a118b0f0679533fb3",
-    "title": "Stretchable all-gel organic electrochemical transistors",
-    "url": "https://doi.org/10.1038/s41467-025-59240-0",
-    "date": "2026-09-27"
-  },
-  {
-    "paperId": "99d4e841cdace7796c3aef599ecae1fba8e8416e",
-    "title": "HaptOGrasp: A Soft Haptic Origami Grasper for Rendering Grip Force Feedback",
-    "url": "https://doi.org/10.1109/RoboSoft63089.2025.11020970",
-    "date": "2026-09-27"
-  },
-  {
-    "paperId": "8c2a7767cf32936e0a5f195a763f3168b4ca8871",
-    "title": "Layer jamming skin\u2010based bionic webbed foot soft gripper with variable stiffness and envelopment",
-    "url": "https://doi.org/10.1016/j.compstruct.2024.118215",
-    "date": "2026-09-27"
-  },
-  {
-    "paperId": "1a32f92870f3faeab1166849928ac9c12df0cd95",
-    "title": "Tunable Bio\u2010Derived Skin\u2010Like Shape Memory Fibers for Smart Suturing",
-    "url": "https://doi.org/10.1002/adfm.202412565",
-    "date": "2026-09-27"
-  },
-  {
-    "paperId": "2174457c4a66b69f6ad174726cba45a8c8012cbe",
-    "title": "Vibration analysis of smart sandwich nanoplate incorporating butterfly auxetic core and piezoelectric face layers under thermal field",
-    "url": "https://doi.org/10.1007/s00707-025-04338-1",
-    "date": "2026-09-27"
-  },
-  {
     "paperId": "d6bbeeaf2a553fef7c82cc90460d360749dc129c",
     "title": "Capturing forceful interaction with deformable objects using a deep learning-powered stretchable tactile array",
     "url": "https://doi.org/10.1038/s41467-024-53654-y",
@@ -2398,5 +2368,35 @@
     "title": "Exploring wave propagation and attenuation in a metamaterial bar using dual-action vibration absorber with multifrequency resonators",
     "url": "https://doi.org/10.1080/15397734.2024.2320745",
     "date": "2026-12-16"
+  },
+  {
+    "paperId": "f5b26a651ba83f1944b57532b8c98078cedbf0d5",
+    "title": "Reconfigurable skin electronics enabled by intrinsically stretchable photoelectric memory transistors",
+    "url": "https://doi.org/10.1038/s41467-026-71589-4",
+    "date": "2026-12-17"
+  },
+  {
+    "paperId": "c60249046fa2cde4b9bc7dd741210e3673a68be3",
+    "title": "Bioinspired Shape Reconfigurable, Printable, and Conductive \u201cE\u2010Skin\u201d Patch with Robust Antibacterial Properties for Human Health Sensing",
+    "url": "https://doi.org/10.1002/adfm.202504088",
+    "date": "2026-12-17"
+  },
+  {
+    "paperId": "8dcc3ade7deec5000df6363dac16cab49928a9ca",
+    "title": "A Multi-line Refreshable Braille Device using a Variable Stiffness Polymer and Stretchable Joule Heating Electrodes",
+    "url": "https://doi.org/10.1109/TOH.2026.3681194",
+    "date": "2026-12-17"
+  },
+  {
+    "paperId": "f12de9c01d70f399e3036912a2d536f7204c869d",
+    "title": "A review of electro-active shape memory polymer composites: Materials engineering strategies for shape memory enhancement",
+    "url": "https://doi.org/10.1016/j.eurpolymj.2024.112861",
+    "date": "2026-12-17"
+  },
+  {
+    "paperId": "a36e1a7886b21634244f0b9bac0b7686685ffbd3",
+    "title": "Architected Elastomers as Load Bearing Actuators for Untethered Soft Robot Walking",
+    "url": "https://doi.org/10.1002/admt.202500503",
+    "date": "2026-12-17"
   }
 ]
