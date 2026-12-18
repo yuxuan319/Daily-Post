@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "d6bbeeaf2a553fef7c82cc90460d360749dc129c",
-    "title": "Capturing forceful interaction with deformable objects using a deep learning-powered stretchable tactile array",
-    "url": "https://doi.org/10.1038/s41467-024-53654-y",
-    "date": "2026-09-28"
-  },
-  {
-    "paperId": "ecd07bf2c07d906ff0a239d69279de65ee8a29f2",
-    "title": "Highly stretchable kirigami-patterned nanofiber-based nanogenerators for harvesting human motion energy to power wearable electronics",
-    "url": "https://doi.org/10.1088/2752-5724/ad2f6a",
-    "date": "2026-09-28"
-  },
-  {
-    "paperId": "9e464c6342de96f8bda0de597e8d0fbbdd1e1673",
-    "title": "A variable stiffness robotic gripper based on parallel beam with vision-based force sensing for flexible grasping",
-    "url": "https://doi.org/10.1017/S026357472300156X",
-    "date": "2026-09-28"
-  },
-  {
-    "paperId": "c251938dfc080b1a6850a95ad573a22f9cf68dbe",
-    "title": "Motion\u2010Adaptive Tessellated Skin Patches With Switchable Adhesion for Wearable Electronics",
-    "url": "https://doi.org/10.1002/adma.202412271",
-    "date": "2026-09-28"
-  },
-  {
-    "paperId": "1e0c5cb37a4f50ef6fb90285454086a003983ac0",
-    "title": "A Lightweight and Affordable Wearable Haptic Controller for Robot-Assisted Microsurgery",
-    "url": "https://doi.org/10.3390/s24092676",
-    "date": "2026-09-28"
-  },
-  {
     "paperId": "b67c855e40de480022fac099616928b28ecba2b5",
     "title": "Lantern\u2010Inspired Electroosmotic Actuator Enabling High Force and Large Quasi\u2010Static Displacement for Haptic Displays and Pulse Sensing",
     "url": "https://doi.org/10.1002/adfm.78285",
@@ -2398,5 +2368,35 @@
     "title": "Architected Elastomers as Load Bearing Actuators for Untethered Soft Robot Walking",
     "url": "https://doi.org/10.1002/admt.202500503",
     "date": "2026-12-17"
+  },
+  {
+    "paperId": "06730834100b15e19d26175b70a751d9cd915eac",
+    "title": "Soft tactile chip with in-situ sensing for haptic rendering and reverse feedback enhanced gross to fine teleoperation",
+    "url": "https://doi.org/10.1038/s41467-026-73000-8",
+    "date": "2026-12-18"
+  },
+  {
+    "paperId": "800227db1ecd5bca4b5167c8022ae55020797506",
+    "title": "Kirigami Cube\u2010Inspired Triboelectric Vector Sensor for Human\u2013Machine Interaction",
+    "url": "https://doi.org/10.1002/adfm.202516876",
+    "date": "2026-12-18"
+  },
+  {
+    "paperId": "8c2a7767cf32936e0a5f195a763f3168b4ca8871",
+    "title": "Layer jamming skin\u2010based bionic webbed foot soft gripper with variable stiffness and envelopment",
+    "url": "https://doi.org/10.1016/j.compstruct.2024.118215",
+    "date": "2026-12-18"
+  },
+  {
+    "paperId": "7c477f5ee3c6fd870d9b4680f726015fcb250064",
+    "title": "Shape memory polymer and composites for space applications: A review",
+    "url": "https://doi.org/10.1002/pc.29707",
+    "date": "2026-12-18"
+  },
+  {
+    "paperId": "093e9fc0ccca3c08c2109fc0c88f617347223675",
+    "title": "Highly Programmable Haptic Decoding and Self\u2010Adaptive Spatiotemporal Feedback Toward Embodied Intelligence",
+    "url": "https://doi.org/10.1002/adfm.202500633",
+    "date": "2026-12-18"
   }
 ]
