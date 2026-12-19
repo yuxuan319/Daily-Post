@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "b67c855e40de480022fac099616928b28ecba2b5",
-    "title": "Lantern\u2010Inspired Electroosmotic Actuator Enabling High Force and Large Quasi\u2010Static Displacement for Haptic Displays and Pulse Sensing",
-    "url": "https://doi.org/10.1002/adfm.78285",
-    "date": "2026-09-29"
-  },
-  {
-    "paperId": "9a99aee4db1d70f575b4eb8c3582e23d6ecc7e79",
-    "title": "A Flexible Capacitive Pressure Sensor with Adjustable Detection Range Based on the Inflatable Dielectric Layer for Human-Computer Interaction.",
-    "url": "https://doi.org/10.1021/acsami.4c08387",
-    "date": "2026-09-29"
-  },
-  {
-    "paperId": "7627ccbb274d47cb96a499c83fe2e21632472e5a",
-    "title": "Physical Maxillofacial Simulator with Variable-Stiffness Sensorized Soft Tissues",
-    "url": "https://doi.org/10.1109/RoboSoft67810.2026.11522826",
-    "date": "2026-09-29"
-  },
-  {
-    "paperId": "2c8cb745234a455d92cda9b910800db8d79b5077",
-    "title": "SHAPE-IT: Exploring Text-to-Shape-Display for Generative Shape-Changing Behaviors with LLMs",
-    "url": "https://doi.org/10.1145/3654777.3676348",
-    "date": "2026-09-29"
-  },
-  {
-    "paperId": "c3b86a5b16da2ef23e2a6d0eb3585b89f901eea7",
-    "title": "A skin-integrated multimodal haptic interface for immersive tactile feedback",
-    "url": "https://doi.org/10.1038/s41928-023-01074-z",
-    "date": "2026-09-29"
-  },
-  {
     "paperId": "49aa2139a9d64fe83983e27e2803ba152ebcf0f1",
     "title": "A Compact, Elastomeric Multimodal Sensor for Tactile Softness Discrimination",
     "url": "https://doi.org/10.1002/admt.202501685",
@@ -2398,5 +2368,35 @@
     "title": "Highly Programmable Haptic Decoding and Self\u2010Adaptive Spatiotemporal Feedback Toward Embodied Intelligence",
     "url": "https://doi.org/10.1002/adfm.202500633",
     "date": "2026-12-18"
+  },
+  {
+    "paperId": "888bb9f3d091089338ac843a118b0f0679533fb3",
+    "title": "Stretchable all-gel organic electrochemical transistors",
+    "url": "https://doi.org/10.1038/s41467-025-59240-0",
+    "date": "2026-12-19"
+  },
+  {
+    "paperId": "1927c4c8e78ac35e8523be4d835a5c7a7a979325",
+    "title": "Dancing with Inflatables: Design Bistable Inflatable Wearables for Choreographic Tools",
+    "url": "https://doi.org/10.1145/3746058.3758387",
+    "date": "2026-12-19"
+  },
+  {
+    "paperId": "0b1f468a783596c0a8865fa5f611bc53594dddc4",
+    "title": "Hydrogel\u2010Based 3D\u2010Printable Stretchable Pressure Sensor",
+    "url": "https://doi.org/10.1002/admt.202501019",
+    "date": "2026-12-19"
+  },
+  {
+    "paperId": "bea9f9779ce54851872c09f8bcd7f5e4681404bc",
+    "title": "A Polymer System with Ultra\u2010High Molecular Potential Energy",
+    "url": "https://doi.org/10.1002/adfm.202505125",
+    "date": "2026-12-19"
+  },
+  {
+    "paperId": "2174457c4a66b69f6ad174726cba45a8c8012cbe",
+    "title": "Vibration analysis of smart sandwich nanoplate incorporating butterfly auxetic core and piezoelectric face layers under thermal field",
+    "url": "https://doi.org/10.1007/s00707-025-04338-1",
+    "date": "2026-12-19"
   }
 ]
