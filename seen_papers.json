@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "49aa2139a9d64fe83983e27e2803ba152ebcf0f1",
-    "title": "A Compact, Elastomeric Multimodal Sensor for Tactile Softness Discrimination",
-    "url": "https://doi.org/10.1002/admt.202501685",
-    "date": "2026-09-30"
-  },
-  {
-    "paperId": "7b95a39ca9cbc4969d0c697b0e2a4558737eefd9",
-    "title": "Highly biodegradable piezoelectric flexible wearable tactile sensors with amino acid crystals: a paradigm shift towards smart transient electronics",
-    "url": "https://doi.org/10.1016/j.cej.2025.162531",
-    "date": "2026-09-30"
-  },
-  {
-    "paperId": "fc660aa606ee653299aa7f57f6c78792062cd87b",
-    "title": "Learning Variable Compliance Control From a Few Demonstrations for Bimanual Robot with Haptic Feedback Teleoperation System",
-    "url": "https://doi.org/10.1109/IROS58592.2024.10801731",
-    "date": "2026-09-30"
-  },
-  {
-    "paperId": "2b8926463bd709d0d1a1a90b643f2ca92034d007",
-    "title": "Review of Shape-Memory Polymer Nanocomposites and Their Applications",
-    "url": "https://doi.org/10.3390/app15052419",
-    "date": "2026-09-30"
-  },
-  {
-    "paperId": "2ad050d60abbc2b7ce7bca5572b13e16314c471d",
-    "title": "Evaluation on Human Perception of Various Vibrotactile Encoding Methods Through a High Density Haptic Feedback Interface",
-    "url": "https://doi.org/10.1109/TOH.2025.3568705",
-    "date": "2026-09-30"
-  },
-  {
     "paperId": "21fe5ae15026152864c9dd6cbc0f198235490a29",
     "title": "A Large Area Soft Robotic Haptic Display",
     "url": "https://doi.org/10.1109/RoboSoft60065.2024.10522012",
@@ -2398,5 +2368,35 @@
     "title": "Vibration analysis of smart sandwich nanoplate incorporating butterfly auxetic core and piezoelectric face layers under thermal field",
     "url": "https://doi.org/10.1007/s00707-025-04338-1",
     "date": "2026-12-19"
+  },
+  {
+    "paperId": "1342c819ce6c4a662d7d07b4fe77bb4c36e577ca",
+    "title": "Advanced Stretchable Aerogels and Foams for Flexible Electronics and Beyond",
+    "url": "https://doi.org/10.1002/adfm.202408707",
+    "date": "2026-12-20"
+  },
+  {
+    "paperId": "3740c86e3e4e09c2df14d3614bd7636a2600c82e",
+    "title": "From Origami to Bistable and Laminate Structures: A Review for Multifunctional Applications from Structural Perspective of Shape\u2010Changing Structures",
+    "url": "https://doi.org/10.1002/aisy.202500505",
+    "date": "2026-12-20"
+  },
+  {
+    "paperId": "fa76035aa27a9d1fce32c9ae4fcebf7e33c15002",
+    "title": "TacFR-Gripper: A Reconfigurable Fin-Ray-Based Gripper with Tactile Skin for In-Hand Manipulation",
+    "url": "https://doi.org/10.3390/act13120521",
+    "date": "2026-12-20"
+  },
+  {
+    "paperId": "3fb704aa470847093417689d0569a552888c3291",
+    "title": "Two\u2010Way Shape Memory Alloy and Polymer Composite Hybrid Smart Actuator With High Speed, Accuracy, and Reversible Deformation",
+    "url": "https://doi.org/10.1002/adfm.202528863",
+    "date": "2026-12-20"
+  },
+  {
+    "paperId": "87bb724f5e74f1a96ae7d3aa885bd6ab14307a36",
+    "title": "Programmable Auxetic Metamaterial\u2010Based E\u2010Skin for Conformable Dual\u2010Mechanism Spatiotemporal Sensing",
+    "url": "https://doi.org/10.1002/adfm.79257",
+    "date": "2026-12-20"
   }
 ]
