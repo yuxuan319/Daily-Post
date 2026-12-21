@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "21fe5ae15026152864c9dd6cbc0f198235490a29",
-    "title": "A Large Area Soft Robotic Haptic Display",
-    "url": "https://doi.org/10.1109/RoboSoft60065.2024.10522012",
-    "date": "2026-10-01"
-  },
-  {
-    "paperId": "842e1f51c6b5ba0608b179f465e661076666f73a",
-    "title": "High Power Density Ag2Se/Sb1.5Bi0.5Te3\u2010Based Fully Printed Origami Thermoelectric Module for Low\u2010Grade Thermal Energy Harvesting",
-    "url": "https://doi.org/10.1002/adfm.202403646",
-    "date": "2026-10-01"
-  },
-  {
-    "paperId": "37f3a7855140f4ee2d24f83381c98a1c30bb2088",
-    "title": "SGPL: An Intelligent Game-Based Secure Collaborative Communication Scheme for Metaverse Over 5G and Beyond Networks",
-    "url": "https://doi.org/10.1109/JSAC.2023.3345403",
-    "date": "2026-10-01"
-  },
-  {
-    "paperId": "096a1fb19c9fe51c889c8dcc66e09f45670295ad",
-    "title": "Evaluating Affective Touch Generated via a Shape-Memory-Alloy Arm-Sleeve by Subjective Report and Facial Muscle Activity",
-    "url": "https://doi.org/10.1109/TOH.2024.3502785",
-    "date": "2026-10-01"
-  },
-  {
-    "paperId": "8be14880d2e94d6666f14ce705bf61eb63416096",
-    "title": "Damping Optimization and Energy Absorption of Mechanical Metamaterials for Enhanced Vibration Control Applications: A Critical Review",
-    "url": "https://doi.org/10.3390/polym17020237",
-    "date": "2026-10-01"
-  },
-  {
     "paperId": "d94bd48642e86f988c062e1408d99cc5d5af5486",
     "title": "A Multimodal Haptic Interface for Simultaneous Softness and Thermal Modulation",
     "url": "https://doi.org/10.1007/978-3-032-32230-2_2",
@@ -2398,5 +2368,35 @@
     "title": "Programmable Auxetic Metamaterial\u2010Based E\u2010Skin for Conformable Dual\u2010Mechanism Spatiotemporal Sensing",
     "url": "https://doi.org/10.1002/adfm.79257",
     "date": "2026-12-20"
+  },
+  {
+    "paperId": "2d2081142aca4e3ea42076ce6c63c1cb83596322",
+    "title": "High Thermal Conductivity of Liquid Crystal Elastomer for Stress\u2010Less Flexible Perovskite Solar Cells",
+    "url": "https://doi.org/10.1002/adfm.202405250",
+    "date": "2026-12-21"
+  },
+  {
+    "paperId": "4ff8bf6531aa6c5c7c817880253ce491dd1a7b45",
+    "title": "Color and Texture-Changeable Modules for Pin-based Shape Display with Spring Structures",
+    "url": "https://doi.org/10.1145/3706599.3721195",
+    "date": "2026-12-21"
+  },
+  {
+    "paperId": "61e4526863bb8d1e99eca21b7ebb882f198f3694",
+    "title": "Characteristics Measurement of Wearable Embroidered Disc-Shaped Textile Array Antenna",
+    "url": "https://doi.org/10.1109/iWAT64079.2025.10931223",
+    "date": "2026-12-21"
+  },
+  {
+    "paperId": "179cef351d2661f27ebd3333211e5d8ffa59647e",
+    "title": "Friction and Wear Resistance of Nanostructured TiNi Shape Memory Alloy",
+    "url": "https://doi.org/10.3390/met14111248",
+    "date": "2026-12-21"
+  },
+  {
+    "paperId": "56e1e2115c7810628ea9c8170ed91d25bc7d31b0",
+    "title": "Biomimetic soft crawling robot with non-contact sensing for confined spaces",
+    "url": "https://doi.org/10.1007/s40843-024-3219-9",
+    "date": "2026-12-21"
   }
 ]
