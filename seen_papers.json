@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "876acdd2c3f0e73520231fbf3fb349f371c78b3b",
-    "title": "An Ultrathin and Lightweight Soft Inflatable Actuator for Natural Tactile Sensory Feedback",
-    "url": "https://doi.org/10.1002/aisy.202500262",
-    "date": "2026-10-03"
-  },
-  {
-    "paperId": "3789c861bc5af618edeb644a40c540f63640dc33",
-    "title": "Interactive Haptic System with Multimodal Tactile Sensing and Hydraulic Feedback for Realistic Human\u2013Machine Interaction",
-    "url": "https://doi.org/10.1002/aisy.202400578",
-    "date": "2026-10-03"
-  },
-  {
-    "paperId": "455e7dc6797482c5f74130484b63ac36cd319682",
-    "title": "Multimodal Haptic Perception Through Synergistic Nanocomposite Sensor Arrays",
-    "url": "https://doi.org/10.1002/admt.202600010",
-    "date": "2026-10-03"
-  },
-  {
-    "paperId": "6aa7a0a005980825c12d5510bd1b91c2feb939bc",
-    "title": "Wearable multi-sensory haptic devices",
-    "url": "https://doi.org/10.1038/s44222-025-00274-w",
-    "date": "2026-10-03"
-  },
-  {
-    "paperId": "8f906355bc306ad5d554baa5fc6c9b50bd4251d4",
-    "title": "A skin-like multimodal haptic interface",
-    "url": "https://doi.org/10.1038/s41928-023-01093-w",
-    "date": "2026-10-03"
-  },
-  {
     "paperId": "6df8616c8b1c712a08659dd7b63f2eea6761b699",
     "title": "Distant Handshakes: Conveying Social Intentions Through Multi-Modal Soft Haptic Gloves",
     "url": "https://doi.org/10.1109/TAFFC.2024.3438761",
@@ -2398,5 +2368,35 @@
     "title": "Dynamically adaptive soft metamaterial for wearable human\u2013machine interfaces",
     "url": "https://doi.org/10.1038/s41467-025-57634-8",
     "date": "2026-12-22"
+  },
+  {
+    "paperId": "30b3c35dcc55650cdbb071be7ee4f79f2fa76005",
+    "title": "Creep-free polyelectrolyte elastomer for drift-free iontronic sensing",
+    "url": "https://doi.org/10.1038/s41563-024-01848-6",
+    "date": "2026-12-23"
+  },
+  {
+    "paperId": "6f6d2508053cc8948ced797711f82e3e6f3bdad3",
+    "title": "Optimal design of electrode placement in electro-tactile display and cutaneous sensory presentation to multiple fingers",
+    "url": "https://doi.org/10.1145/3706599.3721198",
+    "date": "2026-12-23"
+  },
+  {
+    "paperId": "5556a8f8de54cbb25c2febc4d92c2c655194ca50",
+    "title": "Thermoelectric\u2010Thermochromic Dual\u2010Mode Passive Flexible Tactile Sensor for Fine Liquid Recognition Under Non\u2010Contact Mode",
+    "url": "https://doi.org/10.1002/adfm.202514339",
+    "date": "2026-12-23"
+  },
+  {
+    "paperId": "42efada555061bc69c01fd8cc05f2e41131def80",
+    "title": "INNOVATIVE MOTORLESS SOLAR TRACKING SYSTEM USING SHAPE MEMORY ALLOY",
+    "url": "https://doi.org/10.46647/ijetms.2023.v07i03.57",
+    "date": "2026-12-23"
+  },
+  {
+    "paperId": "84c83d25ba5432fdc36de8cccc948ccde64c991e",
+    "title": "A Soft Robot Tactile Finger Using Oxidation-Reduction Graphene\u2013Polyurethane Conductive Sponge",
+    "url": "https://doi.org/10.3390/mi15050628",
+    "date": "2026-12-23"
   }
 ]
