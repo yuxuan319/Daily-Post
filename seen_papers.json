@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "ae7c605e83bab6187975fb70c04fb153bddb4602",
-    "title": "Large-area, untethered, metamorphic, and omnidirectionally stretchable multiplexing self-powered triboelectric skins",
-    "url": "https://doi.org/10.1038/s41467-024-45611-6",
-    "date": "2026-10-05"
-  },
-  {
-    "paperId": "dc2a6126803f85408532ad85193a0ccfec7b5867",
-    "title": "InflatableBots: Inflatable Shape-Changing Mobile Robots for Large-Scale Encountered-Type Haptics in VR",
-    "url": "https://doi.org/10.1145/3613904.3642069",
-    "date": "2026-10-05"
-  },
-  {
-    "paperId": "6d31ed9a5d49e1ab6c3a609321dea26b9c0e1d94",
-    "title": "Design, Control, and Applications of Granular Jamming Grippers in Soft Robotics",
-    "url": "https://doi.org/10.3390/robotics14100132",
-    "date": "2026-10-05"
-  },
-  {
-    "paperId": "75d66f119c8091786d1274cb4b2a59d134b02775",
-    "title": "Wearable Haptic Feedback Interfaces for Augmenting Human Touch",
-    "url": "https://doi.org/10.1002/adfm.202417906",
-    "date": "2026-10-05"
-  },
-  {
-    "paperId": "fdb304ecea1a7919da3bfeabf3b2b1c921734469",
-    "title": "3D dual-mode tactile sensor with decoupled temperature and pressure sensing: Toward biological skins for wearable devices and smart robotics",
-    "url": "https://doi.org/10.1016/j.snb.2023.135255",
-    "date": "2026-10-05"
-  },
-  {
     "paperId": "7772d62340b0fb3d7c64f6906178e3a0c3d9b86e",
     "title": "A flexible skin-mounted haptic interface for multimodal cutaneous feedback",
     "url": "https://doi.org/10.1038/s41928-025-01443-w",
@@ -2398,5 +2368,35 @@
     "title": "Auxetic Structure\u2010Assisted Triboelectric Nanogenerators for Efficient Energy Collection and Wearable Sensing",
     "url": "https://doi.org/10.1002/aenm.202400212",
     "date": "2026-12-24"
+  },
+  {
+    "paperId": "2ad050d60abbc2b7ce7bca5572b13e16314c471d",
+    "title": "Evaluation on Human Perception of Various Vibrotactile Encoding Methods Through a High Density Haptic Feedback Interface",
+    "url": "https://doi.org/10.1109/TOH.2025.3568705",
+    "date": "2026-12-25"
+  },
+  {
+    "paperId": "83428da3ccc4b1c732f0d5a28e5c0f4740a16019",
+    "title": "Shape-Changing Water Droplets on Conductive Patterns Printed on Paper",
+    "url": "https://doi.org/10.1145/3772363.3799145",
+    "date": "2026-12-25"
+  },
+  {
+    "paperId": "a6817b0dded9467b7b7a0d91a25025d2e6e92c46",
+    "title": "Multilevel Tactile Sensor with a Suspended Force\u2010Routing Interface for Mechanically Partitioned Multimodal Sensing",
+    "url": "https://doi.org/10.1002/adfm.80052",
+    "date": "2026-12-25"
+  },
+  {
+    "paperId": "5f01e003e0830a7818dee68e6dae44e3070ab06b",
+    "title": "Shape memory polymer adhesives for on-demand, low-force detachment in skin-interfaced devices",
+    "url": "https://doi.org/10.1038/s41467-026-76622-0",
+    "date": "2026-12-25"
+  },
+  {
+    "paperId": "62c66473c39b25504d142a03dcaa6b1bdfe7ef4c",
+    "title": "Soft robotics for personalized and sustainable wearables",
+    "url": "https://doi.org/10.1038/s44222-025-00359-6",
+    "date": "2026-12-25"
   }
 ]
