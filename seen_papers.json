@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "7772d62340b0fb3d7c64f6906178e3a0c3d9b86e",
-    "title": "A flexible skin-mounted haptic interface for multimodal cutaneous feedback",
-    "url": "https://doi.org/10.1038/s41928-025-01443-w",
-    "date": "2026-10-06"
-  },
-  {
-    "paperId": "f7066b146367a0c3fd783c0839b3ff4f7330048f",
-    "title": "Sparsely actuated modular metamaterials for shape changing interfaces",
-    "url": "https://doi.org/10.1145/3689050.3704942",
-    "date": "2026-10-06"
-  },
-  {
-    "paperId": "f0871986c12ff23a86ace74a66a5ee70282d1d8a",
-    "title": "Energy-efficient dynamic 3D metasurfaces via spatiotemporal jamming interleaved assemblies for tactile interfaces",
-    "url": "https://doi.org/10.1038/s41467-024-51865-x",
-    "date": "2026-10-06"
-  },
-  {
-    "paperId": "4039a8dc1e166acd9b9772aa0f16974e403360b7",
-    "title": "Recent Advances in Shape Memory Polymers: Multifunctional Materials, Multiscale Structures, and Applications",
-    "url": "https://doi.org/10.1002/adfm.202312036",
-    "date": "2026-10-06"
-  },
-  {
-    "paperId": "272685414b81ddc95836b24a5fc6a688149a4a2c",
-    "title": "A Review of Trans\u2010Dimensional Kirigami: From Compliant Mechanism to Multifunctional Robot",
-    "url": "https://doi.org/10.1002/aisy.202500714",
-    "date": "2026-10-06"
-  },
-  {
     "paperId": "fb38607cbab4c3fcdec6cb0c9d88787e2b7603d4",
     "title": "Simultaneous decoding of static, dynamic, and thermal tactile stimuli by using pulsed spike signals in ion-electronic skin",
     "url": "https://doi.org/10.1038/s41528-025-00490-9",
@@ -2398,5 +2368,35 @@
     "title": "Soft robotics for personalized and sustainable wearables",
     "url": "https://doi.org/10.1038/s44222-025-00359-6",
     "date": "2026-12-25"
+  },
+  {
+    "paperId": "0c5fe77685b9ea510c5020fc61931e6bda74f6d3",
+    "title": "Pressure Stimuli and Spatiotemporal Illusions on the Forearm",
+    "url": "https://doi.org/10.1109/TOH.2024.3399394",
+    "date": "2026-12-26"
+  },
+  {
+    "paperId": "2c8cb745234a455d92cda9b910800db8d79b5077",
+    "title": "SHAPE-IT: Exploring Text-to-Shape-Display for Generative Shape-Changing Behaviors with LLMs",
+    "url": "https://doi.org/10.1145/3654777.3676348",
+    "date": "2026-12-26"
+  },
+  {
+    "paperId": "660fd21e3eae5fc5cf5ae438420078df6fd006af",
+    "title": "A Multi-sensory Fusion Framework for Virtual Reality User Experience Design",
+    "url": "https://doi.org/10.1145/3829441.3829442",
+    "date": "2026-12-26"
+  },
+  {
+    "paperId": "94320a807f6c10ac560ffc4dfeccd01b96f7ba2b",
+    "title": "4D Printing of Magnetically Responsive Shape Memory Polymers: Toward Sustainable Solutions in Soft Robotics, Wearables, and Biomedical Devices",
+    "url": "https://doi.org/10.1002/advs.202513091",
+    "date": "2026-12-26"
+  },
+  {
+    "paperId": "0b3132db7b43d8cfd5a0d9bda317ed861015926b",
+    "title": "Programable, Healable and Stretchable High\u2010Performance Thermal Haptic Array for Wearable Virtual Reality",
+    "url": "https://doi.org/10.1002/admt.71170",
+    "date": "2026-12-26"
   }
 ]
