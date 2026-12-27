@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "fb38607cbab4c3fcdec6cb0c9d88787e2b7603d4",
-    "title": "Simultaneous decoding of static, dynamic, and thermal tactile stimuli by using pulsed spike signals in ion-electronic skin",
-    "url": "https://doi.org/10.1038/s41528-025-00490-9",
-    "date": "2026-10-07"
-  },
-  {
-    "paperId": "02e3f943c6799e24fce619993a27aad6bbf2fa8d",
-    "title": "Kirigami-inspired Flexible Strain Sensor for Dynamic Inflation Surface Applications",
-    "url": "https://doi.org/10.1109/RoboSoft63089.2025.11020837",
-    "date": "2026-10-07"
-  },
-  {
-    "paperId": "823ee0c797e65c25c576198b10e7b356fea79d42",
-    "title": "UNICORN: URLLC Network Traffic Classification and OOD Detection for O-RAN",
-    "url": "https://doi.org/10.1109/ICMLCN64995.2025.11140471",
-    "date": "2026-10-07"
-  },
-  {
-    "paperId": "91e7124bb2d12ac8981438ebdf1e935165e7d270",
-    "title": "A soft wearable exoglove for rehabilitation assistance: a novel application of knitted shape-memory alloy as a flexible actuator",
-    "url": "https://doi.org/10.1186/s40691-024-00377-9",
-    "date": "2026-10-07"
-  },
-  {
-    "paperId": "0aeadd602a05b318dcaf1c1530856f0ce4c81f51",
-    "title": "Active magneto-mechanical metamaterial with the wave transmission and Poisson\u2019s ratio controlled via the magnetic field",
-    "url": "https://doi.org/10.1016/j.jsv.2024.118784",
-    "date": "2026-10-07"
-  },
-  {
     "paperId": "0d7f1abb811af57a1c4c2e18eca528e5d3687917",
     "title": "Semi\u2010Solid Stretchable Carbon Nanotubes Inkpad for Hand\u2010Based Haptic Interaction",
     "url": "https://doi.org/10.1002/admt.202301877",
@@ -2398,5 +2368,35 @@
     "title": "Programable, Healable and Stretchable High\u2010Performance Thermal Haptic Array for Wearable Virtual Reality",
     "url": "https://doi.org/10.1002/admt.71170",
     "date": "2026-12-26"
+  },
+  {
+    "paperId": "ae07d7bd79cc604f0bb1676f9dce4b17a9ca45a3",
+    "title": "Wearable flexible ultrasound microneedle patch for cancer immunotherapy",
+    "url": "https://doi.org/10.1038/s41467-025-58075-z",
+    "date": "2026-12-27"
+  },
+  {
+    "paperId": "3226698f52c0a36a4d7c28f18862c9c32be6f15c",
+    "title": "ThreadTessel: A Modularized Tangible Toolkit Leveraging Origami Tessellation for Designing Thread-actuated Shape-changing Structures",
+    "url": "https://doi.org/10.1145/3689050.3704929",
+    "date": "2026-12-27"
+  },
+  {
+    "paperId": "d3c54e0e6dd74e3351a0a447c71e479865f4fd30",
+    "title": "The T-Blep: A Soft Optical Sensor for Stiffness and Contact Force Measurement",
+    "url": "https://doi.org/10.3390/mi15020233",
+    "date": "2026-12-27"
+  },
+  {
+    "paperId": "6aa7a0a005980825c12d5510bd1b91c2feb939bc",
+    "title": "Wearable multi-sensory haptic devices",
+    "url": "https://doi.org/10.1038/s44222-025-00274-w",
+    "date": "2026-12-27"
+  },
+  {
+    "paperId": "7b95a39ca9cbc4969d0c697b0e2a4558737eefd9",
+    "title": "Highly biodegradable piezoelectric flexible wearable tactile sensors with amino acid crystals: a paradigm shift towards smart transient electronics",
+    "url": "https://doi.org/10.1016/j.cej.2025.162531",
+    "date": "2026-12-27"
   }
 ]
