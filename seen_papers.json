@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "0d7f1abb811af57a1c4c2e18eca528e5d3687917",
-    "title": "Semi\u2010Solid Stretchable Carbon Nanotubes Inkpad for Hand\u2010Based Haptic Interaction",
-    "url": "https://doi.org/10.1002/admt.202301877",
-    "date": "2026-10-08"
-  },
-  {
-    "paperId": "0ed2967bd31ca84738ecfa147eba166ef966a2fe",
-    "title": "Active electronic skin: an interface towards ambient haptic feedback on physical surfaces",
-    "url": "https://doi.org/10.1038/s41528-024-00311-5",
-    "date": "2026-10-08"
-  },
-  {
-    "paperId": "e8ab2f4d160bf873c0f39847ff76e0bd664cf20a",
-    "title": "EStatiG: Wearable Haptic Feedback with Multi-Phalanx Electrostatic Brake for Enhanced Object Perception in VR",
-    "url": "https://doi.org/10.1145/3678567",
-    "date": "2026-10-08"
-  },
-  {
-    "paperId": "46de4199278d1aa99d28c445c1b23a08a70232ac",
-    "title": "Flexible and Wearable Tactile Sensors for Intelligent Interfaces",
-    "url": "https://doi.org/10.3390/ma18174010",
-    "date": "2026-10-08"
-  },
-  {
-    "paperId": "7eecfdac40c0797b77016ec0ea1e42df2e4bdd6b",
-    "title": "Embodied Auxetic Intelligence in a Glove\u2010Type Wearable Haptic Interface Connecting Humans to Robots and the Metaverse",
-    "url": "https://doi.org/10.1002/adfm.202502222",
-    "date": "2026-10-08"
-  },
-  {
     "paperId": "3ad2b247f11999764e3a18de13d9322a1db0d236",
     "title": "HaptiYarn: Development of an Actuator Yarn That Can Transform Everyday Textiles Into Haptic Devices",
     "url": "https://doi.org/10.1109/TOH.2024.3371831",
@@ -2398,5 +2368,35 @@
     "title": "Highly biodegradable piezoelectric flexible wearable tactile sensors with amino acid crystals: a paradigm shift towards smart transient electronics",
     "url": "https://doi.org/10.1016/j.cej.2025.162531",
     "date": "2026-12-27"
+  },
+  {
+    "paperId": "628dab9b1d6cecc4d3938fe39e7fb84735aaa866",
+    "title": "Bistable haptic textiles for immersive somatosensory augmentation and sensory substitution",
+    "url": "https://doi.org/10.1038/s44460-026-00120-5",
+    "date": "2026-12-28"
+  },
+  {
+    "paperId": "e37b8adb2ab26eb1558f058f2fe616108b1f5387",
+    "title": "Multimodal Haptic Display Integrating Texture, Softness, and Thermal Rendering for Active Touch",
+    "url": "https://doi.org/10.1002/admt.71463",
+    "date": "2026-12-28"
+  },
+  {
+    "paperId": "f81194939b15d458fa21558a4d097e6867be14ec",
+    "title": "EMG-Based Variable Impedance Control for Enhanced Haptic Feedback in Real-Time Material Recognition",
+    "url": "https://doi.org/10.1109/TOH.2024.3524023",
+    "date": "2026-12-28"
+  },
+  {
+    "paperId": "c251938dfc080b1a6850a95ad573a22f9cf68dbe",
+    "title": "Motion\u2010Adaptive Tessellated Skin Patches With Switchable Adhesion for Wearable Electronics",
+    "url": "https://doi.org/10.1002/adma.202412271",
+    "date": "2026-12-28"
+  },
+  {
+    "paperId": "8be14880d2e94d6666f14ce705bf61eb63416096",
+    "title": "Damping Optimization and Energy Absorption of Mechanical Metamaterials for Enhanced Vibration Control Applications: A Critical Review",
+    "url": "https://doi.org/10.3390/polym17020237",
+    "date": "2026-12-28"
   }
 ]
