@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "3ad2b247f11999764e3a18de13d9322a1db0d236",
-    "title": "HaptiYarn: Development of an Actuator Yarn That Can Transform Everyday Textiles Into Haptic Devices",
-    "url": "https://doi.org/10.1109/TOH.2024.3371831",
-    "date": "2026-10-09"
-  },
-  {
-    "paperId": "04396540936df29af5f67b17fe150340a02c29cd",
-    "title": "SleeveIO: Modular and Reconfigurable Platform for Multimodal Wearable Haptic Feedback Interactions",
-    "url": "https://doi.org/10.1145/3586183.3606739",
-    "date": "2026-10-09"
-  },
-  {
-    "paperId": "8ba5f12eb100c7075ad675a091abe3a16386bb1a",
-    "title": "Flexible Electromagnetic Tactile Sensor Based on Double\u2010Layer High\u2010Density MEMS Coils and Tilted Magnetic Column Array",
-    "url": "https://doi.org/10.1002/admt.202302076",
-    "date": "2026-10-09"
-  },
-  {
-    "paperId": "83e553d40130e3719675bf8ad2944b0a54955188",
-    "title": "Wearable Haptics for Orthotropic Actuation Based on Perpendicularly Nested Auxetic SMA Knotting",
-    "url": "https://doi.org/10.1002/adma.202411353",
-    "date": "2026-10-09"
-  },
-  {
-    "paperId": "35c242fe7dffaa83ecafac9f549dd435528cbd0d",
-    "title": "Vibration Control in Bolted Joints with Locally Resonant Metamaterials",
-    "url": "https://doi.org/10.1016/j.ijmecsci.2025.109999",
-    "date": "2026-10-09"
-  },
-  {
     "paperId": "804d447efa51c35cb8bae2da6399c7ceddf532c1",
     "title": "Novel Biomimetic \u201cSpider Web\u201d Robust, Super\u2010Contractile Liquid Crystal Elastomer Active Yarn Soft Actuator",
     "url": "https://doi.org/10.1002/advs.202400557",
@@ -2398,5 +2368,35 @@
     "title": "Damping Optimization and Energy Absorption of Mechanical Metamaterials for Enhanced Vibration Control Applications: A Critical Review",
     "url": "https://doi.org/10.3390/polym17020237",
     "date": "2026-12-28"
+  },
+  {
+    "paperId": "929f2a80c6871c9ac59615d43399f588b932c336",
+    "title": "Soft Nanomembrane Sensor-Enabled Wearable Multimodal Sensing and Feedback System for Upper-Limb Sensory Impairment Assistance",
+    "url": "https://doi.org/10.1021/acsnano.4c15530",
+    "date": "2026-12-29"
+  },
+  {
+    "paperId": "f7066b146367a0c3fd783c0839b3ff4f7330048f",
+    "title": "Sparsely actuated modular metamaterials for shape changing interfaces",
+    "url": "https://doi.org/10.1145/3689050.3704942",
+    "date": "2026-12-29"
+  },
+  {
+    "paperId": "403fdcb070374f409763035e1144f070edb6121c",
+    "title": "Development of a Two-Finger Haptic Robotic Hand with Novel Stiffness Detection and Impedance Control",
+    "url": "https://doi.org/10.3390/s24082585",
+    "date": "2026-12-29"
+  },
+  {
+    "paperId": "2b8926463bd709d0d1a1a90b643f2ca92034d007",
+    "title": "Review of Shape-Memory Polymer Nanocomposites and Their Applications",
+    "url": "https://doi.org/10.3390/app15052419",
+    "date": "2026-12-29"
+  },
+  {
+    "paperId": "9c8443dfb21b8d429f8b91f793f9a4d30f1d1f3e",
+    "title": "Simulations of Adjustable Two-Dimensional Vibration Patterns Using Piezoelectric Metamaterial",
+    "url": "https://doi.org/10.3390/mi17121449",
+    "date": "2026-12-29"
   }
 ]
