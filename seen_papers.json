@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "5b5c2a3f0fdcc06016b11683970eba3e8c0c15a5",
-    "title": "Spiderweb\u2010Inspired Conformable Stretchable Electronic Skin for Tactile Force and Softness Perception",
-    "url": "https://doi.org/10.1002/adfm.78147",
-    "date": "2026-10-11"
-  },
-  {
-    "paperId": "0f28bd6b4ded72c17bc3ad1bf014a14ab1126b4e",
-    "title": "Diffusive kinks turn kirigami into machines",
-    "url": "https://doi.org/10.1038/s41467-024-45602-7",
-    "date": "2026-10-11"
-  },
-  {
-    "paperId": "1d05d6c4f305cc4484f3e10449b3c59a476cb5ab",
-    "title": "Dual-mode flexible sensor based on magnetic film for wearable smart finger sleeve",
-    "url": "https://doi.org/10.1088/1361-665X/ad6ecf",
-    "date": "2026-10-11"
-  },
-  {
-    "paperId": "96be4de724f6b3d9ade2735b51ef40931b71fd8f",
-    "title": "Design Models and Performance Analysis for a Novel Shape Memory Alloy-Actuated Wearable Hand Exoskeleton for Rehabilitation",
-    "url": "https://doi.org/10.1109/LRA.2024.3455901",
-    "date": "2026-10-11"
-  },
-  {
-    "paperId": "29331cca8fc71674cf0646243314e469292b0796",
-    "title": "Visual\u2013Tactile Fusion and SAC-Based Learning for Robot Peg-in-Hole Assembly in Uncertain Environments",
-    "url": "https://doi.org/10.3390/machines13070605",
-    "date": "2026-10-11"
-  },
-  {
     "paperId": "a6deab8efce378b032abb7ca53d62a4ef5175095",
     "title": "Multimodal, Ultrasensitive, and Biomimetic Electronic Skin Based on Gradient Micro\u2010Frustum Ionogel for Imaginary Keyboard and Haptic Cognition",
     "url": "https://doi.org/10.1002/adfm.202414936",
@@ -2398,5 +2368,35 @@
     "title": "Self\u2010Locking Multistable Metamaterials with Programmable Mechanical Properties and Static Non\u2010Reciprocity",
     "url": "https://doi.org/10.1002/adfm.202507732",
     "date": "2026-12-30"
+  },
+  {
+    "paperId": "ae7c605e83bab6187975fb70c04fb153bddb4602",
+    "title": "Large-area, untethered, metamorphic, and omnidirectionally stretchable multiplexing self-powered triboelectric skins",
+    "url": "https://doi.org/10.1038/s41467-024-45611-6",
+    "date": "2026-12-31"
+  },
+  {
+    "paperId": "0ed2967bd31ca84738ecfa147eba166ef966a2fe",
+    "title": "Active electronic skin: an interface towards ambient haptic feedback on physical surfaces",
+    "url": "https://doi.org/10.1038/s41528-024-00311-5",
+    "date": "2026-12-31"
+  },
+  {
+    "paperId": "8ba5f12eb100c7075ad675a091abe3a16386bb1a",
+    "title": "Flexible Electromagnetic Tactile Sensor Based on Double\u2010Layer High\u2010Density MEMS Coils and Tilted Magnetic Column Array",
+    "url": "https://doi.org/10.1002/admt.202302076",
+    "date": "2026-12-31"
+  },
+  {
+    "paperId": "a346214cd9ffa2104916e8cb49577ae898effb7b",
+    "title": "Heating-mode-defined energy pathways govern non-contact release in shape memory polymer transfer printing",
+    "url": "https://doi.org/10.1007/s40843-026-4250-0",
+    "date": "2026-12-31"
+  },
+  {
+    "paperId": "25afa467b99196db50faf82bc7273e69f3d9e6d6",
+    "title": "Adaptive tactile interaction transfer via digitally embroidered smart gloves",
+    "url": "https://doi.org/10.1038/s41467-024-45059-8",
+    "date": "2026-12-31"
   }
 ]
