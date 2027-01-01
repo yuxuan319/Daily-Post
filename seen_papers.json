@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "a6deab8efce378b032abb7ca53d62a4ef5175095",
-    "title": "Multimodal, Ultrasensitive, and Biomimetic Electronic Skin Based on Gradient Micro\u2010Frustum Ionogel for Imaginary Keyboard and Haptic Cognition",
-    "url": "https://doi.org/10.1002/adfm.202414936",
-    "date": "2026-10-12"
-  },
-  {
-    "paperId": "c92fef4b106cfac0bdf0f9b9554470937c6af117",
-    "title": "Tactile Sensing and Rendering Patch with Dynamic and Static Sensing and Haptic Feedback for Immersive Communication.",
-    "url": "https://doi.org/10.1021/acsami.4c11050",
-    "date": "2026-10-12"
-  },
-  {
-    "paperId": "8c7a128c88c49c55bd8bd18e43e97731810f525d",
-    "title": "The cLVSM: A Novel Compact Linear Variable Stiffness Mechanism Based on Circular Beams",
-    "url": "https://doi.org/10.1186/s10033-024-01098-2",
-    "date": "2026-10-12"
-  },
-  {
-    "paperId": "a9f52d736cda17a871956e4da1227035d6f57db4",
-    "title": "Fluxable: A Tool for Making 3D Printable Sensors and Actuators",
-    "url": "https://doi.org/10.1145/3672539.3686342",
-    "date": "2026-10-12"
-  },
-  {
-    "paperId": "74011a4ad39160f9e012ef2e70574e5c5b4888ef",
-    "title": "Soft robotic hand with tactile palm-finger coordination",
-    "url": "https://doi.org/10.1038/s41467-025-57741-6",
-    "date": "2026-10-12"
-  },
-  {
     "paperId": "501e6cbbca4d2c852e10185519a60d068b462ff2",
     "title": "Extremely durable electrical impedance tomography\u2013based soft and ultrathin wearable e-skin for three-dimensional tactile interfaces",
     "url": "https://doi.org/10.1126/sciadv.adr1099",
@@ -2398,5 +2368,35 @@
     "title": "Adaptive tactile interaction transfer via digitally embroidered smart gloves",
     "url": "https://doi.org/10.1038/s41467-024-45059-8",
     "date": "2026-12-31"
+  },
+  {
+    "paperId": "7eecfdac40c0797b77016ec0ea1e42df2e4bdd6b",
+    "title": "Embodied Auxetic Intelligence in a Glove\u2010Type Wearable Haptic Interface Connecting Humans to Robots and the Metaverse",
+    "url": "https://doi.org/10.1002/adfm.202502222",
+    "date": "2027-01-01"
+  },
+  {
+    "paperId": "96be80dfa12a83eb792a8c378eeeff4f4e855f9b",
+    "title": "Demonstrating VRScroll: A Shape-Changing Device for Precise Sketching in Virtual Reality",
+    "url": "https://doi.org/10.1145/3613905.3648662",
+    "date": "2027-01-01"
+  },
+  {
+    "paperId": "f82085b515eeb875980ec898a62264b0735fe988",
+    "title": "Stiffness and Interface Engineered Soft Electronics with Large\u2010Scale Robust Deformability",
+    "url": "https://doi.org/10.1002/adma.202407886",
+    "date": "2027-01-01"
+  },
+  {
+    "paperId": "c7a26489f8c8c9e1b02c7b8be94363ecf98a267c",
+    "title": "Post-processing treatment of Wire Arc Additive Manufactured NiTi shape memory alloy using laser shock peening process: a study on tensile behavior and fractography analysis",
+    "url": "https://doi.org/10.1007/s00170-025-15058-0",
+    "date": "2027-01-01"
+  },
+  {
+    "paperId": "f46c9db3189a5dc3d90404d1107445e91bfdb901",
+    "title": "Strain\u2010Activated Mechanical Metamaterial With Programmable Dual\u2010Phase Stiffness and Enhanced Energy Absorption",
+    "url": "https://doi.org/10.1002/admt.71216",
+    "date": "2027-01-01"
   }
 ]
