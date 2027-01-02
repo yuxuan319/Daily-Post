@@ -1,35 +1,5 @@
 [
   {
-    "paperId": "501e6cbbca4d2c852e10185519a60d068b462ff2",
-    "title": "Extremely durable electrical impedance tomography\u2013based soft and ultrathin wearable e-skin for three-dimensional tactile interfaces",
-    "url": "https://doi.org/10.1126/sciadv.adr1099",
-    "date": "2026-10-13"
-  },
-  {
-    "paperId": "d17ec05b0bc627d53de49929ba37d2de2cec55bd",
-    "title": "Modular shape-changing tensegrity-blocks enable self-assembling robotic structures",
-    "url": "https://doi.org/10.1038/s41467-025-60982-0",
-    "date": "2026-10-13"
-  },
-  {
-    "paperId": "23647175626672603a7d2cdb4bd74be0884dec15",
-    "title": "A Variable Stiffness Bioinspired Swallowing Gripper Based on Particle Jamming",
-    "url": "https://doi.org/10.1089/soro.2023.0241",
-    "date": "2026-10-13"
-  },
-  {
-    "paperId": "3b965c72c862a6a6a179e7d852c432ec076669ed",
-    "title": "A Review of the Current State of Research and Future Prospectives on Stimulus-Responsive Shape Memory Polymer Composite and Its Blends",
-    "url": "https://doi.org/10.3390/jcs8080324",
-    "date": "2026-10-13"
-  },
-  {
-    "paperId": "b1b9f9f73ed826fd0844cef6e8bd7fc9904a05a5",
-    "title": "HiPalm: Wearable Device for Affective Tactile Interpersonal Communication",
-    "url": "https://doi.org/10.1145/3689050.3705974",
-    "date": "2026-10-13"
-  },
-  {
     "paperId": "a35ef120340c818aeab55fd6eab8540a471d3dbc",
     "title": "Highly Hydrophobic, Self\u2010Healing, and Stretchable N\u2010type Ionogels for High\u2010Performance Wearable Thermoelectrics",
     "url": "https://doi.org/10.1002/adfm.75062",
@@ -2398,5 +2368,35 @@
     "title": "Strain\u2010Activated Mechanical Metamaterial With Programmable Dual\u2010Phase Stiffness and Enhanced Energy Absorption",
     "url": "https://doi.org/10.1002/admt.71216",
     "date": "2027-01-01"
+  },
+  {
+    "paperId": "fb1afc9cfd8c47d0f314b701007c3731764767a5",
+    "title": "A universal method for constructing stretchable and conductive connections in flexible electronics",
+    "url": "https://doi.org/10.1038/s41528-025-00449-w",
+    "date": "2027-01-02"
+  },
+  {
+    "paperId": "7772d62340b0fb3d7c64f6906178e3a0c3d9b86e",
+    "title": "A flexible skin-mounted haptic interface for multimodal cutaneous feedback",
+    "url": "https://doi.org/10.1038/s41928-025-01443-w",
+    "date": "2027-01-02"
+  },
+  {
+    "paperId": "f0871986c12ff23a86ace74a66a5ee70282d1d8a",
+    "title": "Energy-efficient dynamic 3D metasurfaces via spatiotemporal jamming interleaved assemblies for tactile interfaces",
+    "url": "https://doi.org/10.1038/s41467-024-51865-x",
+    "date": "2027-01-02"
+  },
+  {
+    "paperId": "3333ed2bc52f13b61eafb08abcb5c672b96ffbb5",
+    "title": "Application areas, novel constitutive models, challenges and opportunities of shape memory polymer composites: a review",
+    "url": "https://doi.org/10.1680/jemmr.23.00116",
+    "date": "2027-01-02"
+  },
+  {
+    "paperId": "272685414b81ddc95836b24a5fc6a688149a4a2c",
+    "title": "A Review of Trans\u2010Dimensional Kirigami: From Compliant Mechanism to Multifunctional Robot",
+    "url": "https://doi.org/10.1002/aisy.202500714",
+    "date": "2027-01-02"
   }
 ]
